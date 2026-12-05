@@ -1,0 +1,5 @@
+# ads.txt for thanaweya-bsata.github.io
+# No advertising partner is authorised yet.
+# When Google AdSense is approved, replace this file with the line below,
+# using the publisher ID shown in the AdSense account (pub-0000000000000000):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
