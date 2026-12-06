@@ -1,0 +1,80 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>معادلة المستقيم والمستوى - الرياضيات | شرح ثانوية عامة ببساطة</title><meta name="description" content="تمثيل المستقيم والمستوى في الفضاء وحل مسائل التقاطع."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-20-lines-planes.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--c:#4f46e5;--c2:#0891b2;--a:#f59e0b;--bg:#f6f9ff;--ink:#22304a;--mut:#5b6b84}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Cairo','Noto Kufi Arabic','Noto Naskh Arabic',Tahoma,sans-serif;font-size:18px;line-height:1.95;color:var(--ink);background:var(--bg)}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#ffffffee;backdrop-filter:blur(10px);padding:10px 20px;box-shadow:0 2px 14px #4f46e514;border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#4f46e5,#06b6d4,#f59e0b,#ec4899) 1}
+header img{width:44px;height:44px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 8px #4f46e533}
+header b{font-size:21px;font-weight:800;background:linear-gradient(90deg,#4f46e5,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+header nav{display:flex;gap:6px;margin-inline-start:auto}
+header a{margin:0;padding:4px 12px;border-radius:20px;font-size:16px;font-weight:600;color:var(--ink);text-decoration:none}
+header a:hover{background:#eef2ff}
+.sbox{position:relative;flex:1;min-width:160px;max-width:300px}
+.sbox input{font:inherit;font-size:16px;padding:6px 16px;border-radius:22px;border:1px solid #e2e8f5;width:100%;max-width:100%;background:#fff;color:var(--ink)}
+#res{position:absolute;top:44px;inset-inline-start:0;width:340px;max-width:92vw;background:#fff;border-radius:12px;box-shadow:0 8px 30px #4f46e530;max-height:60vh;overflow:auto;display:none}
+#res a{display:block;color:var(--c);padding:8px 14px;border-bottom:1px solid #eef2fa;font-size:16px;line-height:1.6;text-decoration:none;margin:0;border-radius:0}
+#res a small{display:block;color:var(--mut)}
+#res a:hover{background:#f2f6ff}
+main{max-width:1000px;margin:0 auto;padding:24px 18px 40px}
+h1{font-size:36px;font-weight:800;color:#1d2b52;line-height:1.5;margin:.3em 0}
+h3{background:none;color:#1d2b52;padding:0;font-size:23px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.4em}
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:80px 24px;box-shadow:0 10px 30px #4f46e51c;background:linear-gradient(135deg,#eef2ff,#e0f7fa 55%,#fef9c3);text-align:center}
+.hero h1{font-size:44px;margin:0;color:#1d2b52}
+.hero p{font-size:20px;max-width:640px;margin:10px auto 0;color:#40507a}
+.blob{position:absolute;border-radius:50%;opacity:.5;animation:fl 7s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-18px) scale(1.06)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{position:relative;display:block;background:#fff;border:0;border-radius:18px;padding:22px 14px 16px;font-weight:700;box-shadow:0 2px 10px #4f46e514;transition:.25s;text-align:center;color:var(--ink);text-decoration:none;overflow:hidden;font-size:19px}
+.card::before{content:"";position:absolute;top:0;right:0;left:0;height:5px;background:var(--cc,#4f46e5)}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 26px #4f46e52b}
+.card svg{width:76px;height:76px;display:block;margin:6px auto 10px}
+.card small{display:block;color:var(--mut);font-size:14px;font-weight:400}
+.sec{background:#fff;border:0;border-radius:16px;padding:8px 22px 16px;box-shadow:0 2px 10px #4f46e512;margin:16px 0}
+.sec ul{padding-inline-start:22px}
+.sec li::marker{color:var(--c2)}
+.note{border:1px solid #dbe7ff;background:#f2f7ff;border-radius:12px;padding:10px 16px;margin:14px 0;color:#40507a}
+.box{border:2px solid #fcd34d;border-radius:12px;padding:8px 14px;margin:10px 0;background:#fffbeb}
+.eq{direction:ltr;text-align:center;font-family:'DejaVu Sans',Arial,sans-serif;background:#f2f6ff;padding:6px;margin:8px 0;border-radius:8px;overflow-x:auto;color:#1d2b52}
+img.ph{width:100%;max-height:300px;object-fit:cover;border-radius:16px}
+table{width:100%;border-collapse:collapse;background:#fff}
+td{border:1px solid #dbe4f3;padding:6px;text-align:center}
+.subjhero{display:flex;align-items:center;gap:18px;background:linear-gradient(135deg,#fff, #f6f9ff);border-radius:20px;padding:16px 22px;box-shadow:0 3px 14px #4f46e514;border-inline-start:6px solid var(--cc,#4f46e5);margin-bottom:6px;flex-wrap:wrap}
+.subjhero .art svg{width:96px;height:96px;display:block}
+.subjhero h1{margin:0}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:10px 0}
+.vcard{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px #4f46e51a;transition:.25s}
+.vcard:hover{transform:translateY(-4px);box-shadow:0 12px 26px #4f46e52b}
+.vthumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#e0f2fe,#ede9fe)}
+.vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vthumb svg{position:absolute;inset:0;width:100%;height:100%}
+.vtime{position:absolute;bottom:8px;inset-inline-end:8px;background:#0009;color:#fff;padding:1px 8px;border-radius:8px;font-size:13px}
+.vbody{padding:12px 16px 16px}
+.vbody b{font-size:19px;color:#1d2b52}
+.vbody p{margin:6px 0 10px;font-size:15.5px;line-height:1.7;color:var(--mut)}
+.soon{display:inline-block;background:#fef3c7;color:#b45309;border-radius:14px;padding:2px 12px;font-size:14px;font-weight:700}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}
+.chip{background:#fff;border:1px solid #e2e8f5;border-radius:18px;padding:4px 14px;font-size:15px;color:var(--mut)}
+footer{background:linear-gradient(90deg,#eef2ff,#e0f7fa);color:#40507a;padding:28px 18px;margin-top:20px;text-align:center}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card{font-size:17px;padding:16px 6px}.card svg{width:60px;height:60px}body{font-size:17px}h1{font-size:27px}.hero h1{font-size:30px}.hero{padding:50px 16px}header nav{display:none}.sbox{flex:1}.sbox input{width:100%}.subjhero .art svg{width:64px;height:64px}}
+
+.now{display:inline-block;background:#16a34a;color:#fff;padding:3px 12px;border-radius:14px;font-size:13px;font-weight:700;margin-top:6px}a.vcardlink{text-decoration:none;color:inherit;display:block}.watchwrap{max-width:820px;margin:0 auto}.watchwrap video{width:100%;border-radius:16px;background:#0f172a;box-shadow:0 8px 30px #0f172a33}.watchwrap h1{font-size:24px;margin:16px 0 6px}.watchback{display:inline-block;margin-top:14px;color:#4f46e5;font-weight:700}
+.vnum{position:absolute;top:8px;inset-inline-end:8px;background:#4f46e5;color:#fff;padding:2px 12px;border-radius:12px;font-size:14px;font-weight:700;box-shadow:0 2px 6px #4f46e544}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vplay span{width:54px;height:54px;border-radius:50%;background:#ffffffdd;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px #0003}
+.vplay svg{width:24px;height:24px;position:static}
+</style><style>.lesson{max-width:820px;margin:0 auto}.lesson h1{font-size:30px}.lesson p,.lesson li{font-size:18px}.quiz{background:#fff;border-radius:16px;padding:10px 22px 18px;box-shadow:0 2px 10px #4f46e512;margin:18px 0}.qq{margin:14px 0;padding:10px 0;border-bottom:1px solid #eef2fa}.qq label{display:block;padding:3px 8px;border-radius:8px;cursor:pointer}.qq label:hover{background:#f2f6ff}.fb{font-size:16px;margin-top:4px}.ok{color:#15803d}.no{color:#b91c1c}.qbtn{font:inherit;background:#4f46e5;color:#fff;border:0;border-radius:20px;padding:6px 22px;cursor:pointer;font-weight:700}.lnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 0}.lnav a{background:#eef2ff;border-radius:20px;padding:4px 16px;text-decoration:none;color:#4f46e5;font-weight:700}.lm{color:var(--mut);font-size:15px}</style><meta name="robots" content="index,follow,max-image-preview:large"><meta name="author" content="ثانوية عامة ببساطة"><meta property="og:site_name" content="ثانوية عامة ببساطة"><meta property="og:type" content="article"><meta property="og:title" content="معادلة المستقيم والمستوى - الرياضيات | شرح ثانوية عامة ببساطة"><meta property="og:description" content="تمثيل المستقيم والمستوى في الفضاء وحل مسائل التقاطع."><meta property="og:image" content="https://thanaweya-bsata.github.io/banner.jpg"><meta property="og:url" content="https://thanaweya-bsata.github.io/math-20-lines-planes.html"><meta property="og:locale" content="ar_EG"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="معادلة المستقيم والمستوى - الرياضيات | شرح ثانوية عامة ببساطة"><meta name="twitter:description" content="تمثيل المستقيم والمستوى في الفضاء وحل مسائل التقاطع."><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "معادلة المستقيم والمستوى - الرياضيات", "description": "تمثيل المستقيم والمستوى في الفضاء وحل مسائل التقاطع.", "datePublished": "2026-12-06T08:14:04+02:00", "dateModified": "2026-12-06T08:14:04+02:00", "inLanguage": "ar", "mainEntityOfPage": "https://thanaweya-bsata.github.io/math-20-lines-planes.html", "author": {"@type": "Organization", "name": "ثانوية عامة ببساطة"}, "publisher": {"@type": "Organization", "name": "ثانوية عامة ببساطة", "logo": {"@type": "ImageObject", "url": "https://thanaweya-bsata.github.io/logo.png"}}, "isPartOf": {"@type": "WebSite", "name": "ثانوية عامة ببساطة", "url": "https://thanaweya-bsata.github.io/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://thanaweya-bsata.github.io/"}, {"@type": "ListItem", "position": 2, "name": "الرياضيات", "item": "https://thanaweya-bsata.github.io/math.html"}, {"@type": "ListItem", "position": 3, "name": "معادلة المستقيم والمستوى", "item": "https://thanaweya-bsata.github.io/math-20-lines-planes.html"}]}</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 20</div><h1>معادلة المستقيم والمستوى</h1><div class="note">تمثيل المستقيم والمستوى في الفضاء وحل مسائل التقاطع.</div><h3>المستقيم</h3>
+<p>معادلة المستقيم المار بالنقطة (x₀ ، y₀ ، z₀) والمتجه (a ، b ، c) موازٍ له تُكتب بارامتريًا:</p>
+<div class="eq">x = x₀ + at ، y = y₀ + bt ، z = z₀ + ct</div>
+<h3>المستوى</h3>
+<p>معادلة المستوى المار بالنقطة (x₀ ، y₀ ، z₀) والعمودي على المتجه (A ، B ، C):</p>
+<div class="eq">A(x − x₀) + B(y − y₀) + C(z − z₀) = 0</div>
+<p>المتجه (A ، B ، C) هو العمودي على المستوى.</p>
+<h3>حالات خاصة</h3>
+<ul>
+<li>المستويان متوازيان إذا كان متجهاهما العموديان متوازيين، ومتعامدان إذا كان حاصل ضربهما القياسي صفرًا.</li>
+<li>المستقيم يوازي المستوى إذا كان متجه اتجاهه عموديًا على متجه المستوى.</li>
+</ul>
+<h3>أمثلة</h3>
+<div class="box">معادلة المستوى المار بـ (1 ، 2 ، 3) والعمودي على (2 ، −1 ، 4): 2(x − 1) − (y − 2) + 4(z − 3) = 0 أي 2x − y + 4z − 12 = 0.</div>
+<div class="box">المستقيم x = 1 + 2t و y = 3 − t و z = 2t يمر بـ (1 ، 3 ، 0) واتجاهه (2 ، −1 ، 2).</div>
+<div class="box">هل المستويان x + y + z = 3 و x − y = 0 متعامدان؟ حاصل الضرب القياسي = (1)(1) + (1)(−1) + (1)(0) = 0، نعم متعامدان.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="هذه قاعدة المعادلة العامة."><b>1) معاملات x و y و z في معادلة المستوى تمثل</b><label><input type="radio" name="q0" value="1"> نقطة عليه</label><label><input type="radio" name="q0" value="2"> متجهًا عموديًا عليه</label><label><input type="radio" name="q0" value="3"> اتجاه مستقيم فيه</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="حاصل الضرب القياسي صفر."><b>2) المستقيم الموازي للمستوى متجه اتجاهه</b><label><input type="radio" name="q1" value="1"> عمودي على متجه المستوى</label><label><input type="radio" name="q1" value="2"> موازٍ لمتجه المستوى</label><label><input type="radio" name="q1" value="3"> لا علاقة</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="t واحدة."><b>3) عدد البارامترات اللازمة لتحديد نقطة على المستقيم</b><label><input type="radio" name="q2" value="1"> 1</label><label><input type="radio" name="q2" value="2"> 3</label><label><input type="radio" name="q2" value="3"> 2</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-19-vectors-space.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-21-statistics.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
