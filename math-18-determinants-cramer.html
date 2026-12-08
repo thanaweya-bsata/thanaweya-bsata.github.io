@@ -69,21 +69,30 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 18</div><h1>المحددات وقاعدة كرامر</h1><div class="note">حساب محدد 2×2 و3×3 وحل المعادلات بكرامر.</div><h2>محدد 2×2</h2>
-<div class="eq">det [a b ; c d] = ad − bc</div>
-<h2>محدد 3×3</h2>
-<p>نفك على الصف الأول: a(ei − fh) − b(di − fg) + c(dh − eg) للمصفوفة [a b c ; d e f ; g h i].</p>
-<h2>قاعدة كرامر</h2>
-<p>لحل نظام معادلتين:</p>
-<div class="eq">a₁x + b₁y = c₁ ، a₂x + b₂y = c₂</div>
-<p>نحسب D = a₁b₂ − a₂b₁. لو كان D ≠ 0 فالحل وحيد:</p>
-<div class="eq">x = Dx ÷ D ، y = Dy ÷ D</div>
-<p>حيث Dx نبدل عمود x بعمود الثوابت، وDy نبدل عمود y.</p>
-<h2>أمثلة</h2>
-<div class="box">حل x + y = 5 و 2x − y = 1: D = (1)(−1) − (1)(2) = −3. Dx = 5(−1) − 1(1) = −6 فـ x = 2. Dy = 1(1) − 5(2) = −9 فـ y = 3. تحقق: 2 + 3 = 5 و 4 − 3 = 1.</div>
-<div class="box">det [2 3 ; 1 4] = 8 − 3 = 5.</div>
-<h2>معنى D</h2>
-<ul>
-<li>D ≠ 0: حل وحيد.</li>
-<li>D = 0: لا حل أو عدد لا نهائي من الحلول.</li>
-</ul><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="1" data-e="8 − 3."><b>1) محدد [2 3; 1 4]</b><label><input type="radio" name="q0" value="1"> 5</label><label><input type="radio" name="q0" value="2"> 11</label><label><input type="radio" name="q0" value="3"> 8</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="المستويان متوازيان أو متطابقان."><b>2) في كرامر إذا كان D صفرًا</b><label><input type="radio" name="q1" value="1"> حل وحيد</label><label><input type="radio" name="q1" value="2"> لا حل أو لا نهائي</label><label><input type="radio" name="q1" value="3"> دائمًا لا حل</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="قاعدة كرامر."><b>3) Dx نحصل عليها</b><label><input type="radio" name="q2" value="1"> بتبديل عمود x بالثوابت</label><label><input type="radio" name="q2" value="2"> بحذف صف</label><label><input type="radio" name="q2" value="3"> بجمع المصفوفتين</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="math-19-vectors-space.html">المتجهات في الفضاء</a></li><li><a href="math-17-matrices.html">المصفوفات</a></li><li><a href="math-20-lines-planes.html">معادلة المستقيم والمستوى</a></li><li><a href="math.html#lessons">كل دروس الرياضيات</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="math-17-matrices.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-19-vectors-space.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 18</div><h1>المحددات وقاعدة كرامر</h1><div class="note">حساب محدد 2×2 و3×3 وحل المعادلات بكرامر.</div><h3>الشرح</h3>
+<p>المحدد هو رقم بيتحسب من عناصر مصفوفة مربعة، وبيستخدم في تحديد إذا كانت المصفوفة ليها معكوس وفي حل الأنظمة الخطية. للمصفوفة 2×2 المحدد هو حاصل ضرب عنصري القطر الرئيسي ناقص حاصل ضرب العنصرين التانيين.</p>
+<p>للمصفوفة 3×3 بنستخدم طريقة المفكوك: نختار صفًا أو عمودًا، ونضرب كل عنصر فيه في المحدد الصغير الناتج من حذف صفه وعموده، مع إشارات متبادلة موجب سالب موجب. الطريقة دي بتفك المحدد الكبير لمحددات أصغر، ولو فيه صف أو عمود فيه أصفار فمن الأفضل نفك عنده لتقليل الحسابات.</p>
+<p>المحددات ليها خصائص بتوفر وقت كبير: لو المصفوفة فيها صفين متساويين أو صف من الأصفار فالمحدد صفر. ولو ضربنا صفًا في ثابت فالمحدد بيتضرب في الثابت. ولو بدلنا صفين فالمحدد بيغير إشارته. ولو أضفنا مضاعف صف لصف تاني فالمحدد ما بيتغيرش.</p>
+<p>قاعدة كرامر طريقة لحل نظام معادلات خطية عددها بيساوي عدد المجاهيل ومحدد معاملاتها مش صفر. بنحسب محدد النظام، وبعدين لكل مجهول بنستبدل عموده بعمود الثوابت ونحسب محدد جديد، والقيمة بتساوي المحدد الجديد على محدد النظام.</p>
+<p>لو محدد النظام صفر، فالقاعدة مش بتنطبق، والنظام إما ليس له حل أو له عدد لا نهائي من الحلول. التمييز بين الحالتين بيتم بفحص المحددات الناتجة عن الاستبدال.</p>
+<h3>القوانين</h3>
+<div class="eq">محدد 2×2: |a b؛ c d| = ad − bc</div>
+<div class="eq">قاعدة كرامر: x = محدد x ÷ محدد النظام، و y = محدد y ÷ محدد النظام</div>
+<div class="eq">النظام له حل وحيد إذا كان محدد المعاملات لا يساوي صفرًا</div>
+<h3>مثال محلول خطوة بخطوة</h3>
+<p>حل النظام: 2x + 3y = 8، و x − y = 1، باستخدام قاعدة كرامر.</p>
+<p>الخطوة الأولى: محدد النظام = 2 × (−1) − 3 × 1 = −2 − 3 = −5.</p>
+<p>الخطوة الثانية: محدد x بنستبدل عمود المعاملات بعمود الثوابت: |8 3؛ 1 −1| = −8 − 3 = −11.</p>
+<p>الخطوة الثالثة: محدد y = |2 8؛ 1 1| = 2 − 8 = −6.</p>
+<p>الخطوة الرابعة: x = −11 ÷ −5 = 2.2، و y = −6 ÷ −5 = 1.2.</p>
+<p>للتحقق نعوض في المعادلة الأولى: 2 × 2.2 + 3 × 1.2 = 4.4 + 3.6 = 8، وهي صحيحة.</p>
+<h3>سؤال على نمط الامتحان</h3>
+<p>السؤال: احسب محدد المصفوفة 3×3 التي صفها الأول (1، 2، 3) والثاني (0، 1، 4) والثالث (5، 6، 0).</p>
+<p>الحل: نفك عند الصف الثاني لأنه فيه صفر: المحدد = −0 × (...) + 1 × |1 3؛ 5 0| − 4 × |1 2؛ 5 6|.</p>
+<p>المحدد الأول = 1 × 0 − 3 × 5 = −15، والثاني = 1 × 6 − 2 × 5 = −4.</p>
+<p>إذن المحدد = 1 × (−15) − 4 × (−4) = −15 + 16 = 1.</p>
+<h3>غلطة شائعة</h3>
+<p>الغلطة الأولى في ترتيب الطرح في محدد 2×2، فيحسب bc − ad بدل ad − bc فتطلع الإشارة معكوسة. الغلطة التانية في المفكوك إن الطالب ينسى الإشارات المتبادلة فتطلع الحدود كلها موجبة. والغلطة التالتة إنه يستخدم قاعدة كرامر ومحدد النظام صفر، وساعتها القاعدة غير صالحة والنظام مختلف.</p>
+<h3>تدريبات</h3>
+<div class="box">تدريب 1: احسب محدد [3 4؛ 2 5]. الحل: 15 − 8 = 7.</div>
+<div class="box">تدريب 2: حل بقاعدة كرامر: x + y = 5، و 2x − y = 1. الحل: محدد النظام = −1 − 2 = −3، محدد x = −5 − 1 = −6، إذن x = 2، ومحدد y = 1 − 10 = −9، إذن y = 3.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="صف أصفار يجعل المحدد صفرًا."><b>1) محدد المصفوفة التي فيها صف من الأصفار يساوي</b><label><input type="radio" name="q0" value="1"> واحد</label><label><input type="radio" name="q0" value="2"> صفر</label><label><input type="radio" name="q0" value="3"> لا نهائي</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="المحدد غير الصفري شرط الحل الوحيد."><b>2) قاعدة كرامر تنطبق عندما يكون محدد المعاملات</b><label><input type="radio" name="q1" value="1"> صفرًا</label><label><input type="radio" name="q1" value="2"> لا يساوي صفرًا</label><label><input type="radio" name="q1" value="3"> موجبًا دائمًا</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="1×4 − 2×3 = −2."><b>3) محدد المصفوفة [1 2؛ 3 4] يساوي</b><label><input type="radio" name="q2" value="1"> −2</label><label><input type="radio" name="q2" value="2"> 2</label><label><input type="radio" name="q2" value="3"> 10</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-17-matrices.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-19-vectors-space.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>

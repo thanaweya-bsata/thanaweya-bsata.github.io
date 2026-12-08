@@ -69,18 +69,32 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 12</div><h1>مشتقات الدوال الأسية واللوغاريتمية</h1><div class="note">اشتقاق e^x و ln x مع قاعدة السلسلة.</div><h2>القواعد</h2>
-<ul>
-<li>مشتقة e^x هي e^x.</li>
-<li>مشتقة e^(kx) هي k e^(kx).</li>
-<li>مشتقة ln x هي 1 ÷ x، ومشتقة ln(f(x)) هي f′(x) ÷ f(x).</li>
-</ul>
-<h2>أمثلة</h2>
-<div class="box">اشتق y = e^(3x): y′ = 3e^(3x).</div>
-<div class="box">اشتق y = e^(x²): y′ = 2x e^(x²).</div>
-<div class="box">اشتق y = ln(5x + 2): y′ = 5 ÷ (5x + 2).</div>
-<div class="box">اشتق y = x ln x: بقاعدة الضرب y′ = ln x + x × (1 ÷ x) = ln x + 1.</div>
-<div class="box">اشتق y = ln(x² + 1): y′ = 2x ÷ (x² + 1).</div>
-<h2>تطبيقات</h2>
-<p>النمو والتحلل الأسي: الكمية N = N₀ e^(kt). إذا كان k موجبًا فهو نمو، وسالب فهو تحلل. وفي الفائدة المركبة المتصلة A = P e^(rt).</p>
-<div class="box">تضاعف عدد بكتيريا من 1000 إلى 2000 في ساعة: 2000 = 1000 e^k فـ k = ln 2 ≈ 0.693 لكل ساعة.</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="1" data-e="مشتقة الداخلية 2."><b>1) مشتقة e^(2x)</b><label><input type="radio" name="q0" value="1"> 2e^(2x)</label><label><input type="radio" name="q0" value="2"> e^(2x)</label><label><input type="radio" name="q0" value="3"> 2x e^(2x)</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="قاعدة أساسية."><b>2) مشتقة ln x</b><label><input type="radio" name="q1" value="1"> 1÷x</label><label><input type="radio" name="q1" value="2"> x</label><label><input type="radio" name="q1" value="3"> ln x ÷ x</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="قاعدة الضرب."><b>3) مشتقة x ln x</b><label><input type="radio" name="q2" value="1"> ln x + 1</label><label><input type="radio" name="q2" value="2"> 1÷x</label><label><input type="radio" name="q2" value="3"> ln x</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="math-13-trig-limits-derivatives.html">النهايات والمشتقات المثلثية</a></li><li><a href="math-11-curve-sketching.html">رسم المنحنيات</a></li><li><a href="math-14-rolle-mvt.html">نظريتا رول والقيمة المتوسطة</a></li><li><a href="math.html#lessons">كل دروس الرياضيات</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="math-11-curve-sketching.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-13-trig-limits-derivatives.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 12</div><h1>مشتقات الدوال الأسية واللوغاريتمية</h1><div class="note">اشتقاق e^x و ln x مع قاعدة السلسلة.</div><h3>الشرح</h3>
+<p>الدالة الأسية الطبيعية e^x هي الدالة الوحيدة اللي مشتقتها تساوي نفسها، وده اللي بيميزها ويخليها أساس للنمو والاضمحلال في الفيزياء والاقتصاد. أي دالة على الصورة e^(u) مشتقتها هي e^(u) مضروبة في مشتقة الأس u، وده تطبيق مباشر لقاعدة السلسلة.</p>
+<p>لو الأساس مش e، زي 2^x أو 5^x، فالمشتقة بتساوي الدالة نفسها مضروبة في لوغاريتم الأساس. يعني مشتقة a^x هي a^x في ln a. لاحظ إن ln a رقم ثابت، فمثلًا مشتقة 2^x هي 2^x في ln 2.</p>
+<p>الدالة اللوغاريتمية الطبيعية ln x مشتقتها 1 ÷ x، ودي حالة خاصة من قاعدة عامة: مشتقة ln u تساوي مشتقة u ÷ u. والقاعدة دي مهمة جدًا في التكامل بالتعويض وفي مسائل النمو.</p>
+<p>لو اللوغاريتم بأساس تاني، زي log_a x، فالمشتقة تساوي 1 ÷ (x ln a). يعني فيه عامل قسمة إضافي على لوغاريتم الأساس.</p>
+<p>فيه تطبيق مهم اسمه الاشتقاق اللوغاريتمي، بنستخدمه لما تكون الدالة مرفوعة لأس متغير، زي x^x. بناخد لوغاريتم الطرفين الأول، فبيتحول الأس لمضروب، وبعدين نشتق ضمنيًا. الطريقة دي بتحول مسائل مستحيلة إلى مسائل بسيطة.</p>
+<p>كمان الدوال الأسية واللوغاريتمية بتربط بينها علاقة عكسية، وكتير من مسائل الامتحان بتعتمد على تبسيط التعبير قبل الاشتقاق باستخدام خصائص اللوغاريتمات.</p>
+<h3>القوانين</h3>
+<div class="eq">مشتقة e^x = e^x، ومشتقة e^(u) = e^(u) × u′</div>
+<div class="eq">مشتقة a^x = a^x × ln a</div>
+<div class="eq">مشتقة ln x = 1 ÷ x، ومشتقة ln u = u′ ÷ u</div>
+<div class="eq">مشتقة log_a x = 1 ÷ (x ln a)</div>
+<h3>مثال محلول خطوة بخطوة</h3>
+<p>أوجد المشتقة الأولى للدالة y = e^(3x² + 1).</p>
+<p>الخطوة الأولى: نحدد الأس u = 3x² + 1.</p>
+<p>الخطوة الثانية: نشتق الأس: u′ = 6x.</p>
+<p>الخطوة الثالثة: نطبق القاعدة: y′ = e^(3x² + 1) × 6x.</p>
+<p>الخطوة الرابعة: نرتب الناتج: y′ = 6x e^(3x² + 1).</p>
+<p>للتحقق: عند x = 0 تكون المشتقة صفرًا، وده منطقي لأن الدالة عند الصفر في أقل قيمة لها، فالمماس أفقي.</p>
+<h3>سؤال على نمط الامتحان</h3>
+<p>السؤال: أوجد المشتقة الأولى للدالة y = ln(2x² + 5)، ثم أوجد قيمة المشتقة عند x = 1.</p>
+<p>الحل: نطبق القاعدة: y′ = (مشتقة الداخل) ÷ الداخل = 4x ÷ (2x² + 5).</p>
+<p>عند x = 1: y′ = 4 ÷ (2 + 5) = 4 ÷ 7 ≈ 0.571.</p>
+<p>لاحظ إن الإشارة موجبة لأن الداخل موجب دائمًا، والدالة متزايدة عند النقطة دي.</p>
+<h3>غلطة شائعة</h3>
+<p>الغلطة الأولى إن الطالب يشتق ln u ويكتب 1 ÷ u وينسى مشتقة الداخل، ودي بتضيع درجات كتير. الغلطة التانية الخلط بين مشتقة a^x ومشتقة x^a، فالأولى أسية والثانية قوة، وكل واحدة ليها قانون مختلف تمامًا. والغلطة التالتة نسيان ln a في مشتقة الأساس غير الطبيعي، فيكتب مشتقة 3^x كأنها 3^x بس.</p>
+<h3>تدريبات</h3>
+<div class="box">تدريب 1: أوجد مشتقة y = e^(5x). الحل: y′ = 5 e^(5x).</div>
+<div class="box">تدريب 2: أوجد مشتقة y = ln(3x + 1). الحل: y′ = 3 ÷ (3x + 1).</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="الدالة الأسية الطبيعية مشتقتها نفسها."><b>1) مشتقة e^x تساوي</b><label><input type="radio" name="q0" value="1"> x e^(x−1)</label><label><input type="radio" name="q0" value="2"> e^x</label><label><input type="radio" name="q0" value="3"> e^x ÷ x</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="بقاعدة السلسلة نحصل على 5 ÷ 5x وهو 1 ÷ x."><b>2) مشتقة ln(5x) تساوي</b><label><input type="radio" name="q1" value="1"> 5 ÷ x</label><label><input type="radio" name="q1" value="2"> 1 ÷ x</label><label><input type="radio" name="q1" value="3"> 5x</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الأساس غير الطبيعي يضاف له لوغاريتم الأساس."><b>3) مشتقة 2^x تساوي</b><label><input type="radio" name="q2" value="1"> 2^x</label><label><input type="radio" name="q2" value="2"> 2^x ln 2</label><label><input type="radio" name="q2" value="3"> x 2^(x−1)</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-11-curve-sketching.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-13-trig-limits-derivatives.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
