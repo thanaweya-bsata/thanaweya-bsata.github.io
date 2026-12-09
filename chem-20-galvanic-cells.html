@@ -69,24 +69,32 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الكيمياء - الدرس 20</div><h1>الخلايا الجلفانية (الفولتية)</h1><div class="note">مكونات الخلية الجلفانية ورمزها واتجاه الإلكترونات.</div><h2>فكرة الخلية</h2>
-<p>خلية تحول الطاقة الكيميائية الناتجة من تفاعل أكسدة واختزال تلقائي إلى طاقة كهربية. مثال خلية دانيال (خارصين ونحاس).</p>
-<h2>المكونات</h2>
-<ul>
-<li>نصفا خلية، كل منهما قطب مغمور في محلول أيوناته.</li>
-<li>سلك خارجي يوصل بين القطبين.</li>
-<li>قنطرة ملحية أو حاجز مسامي لإتمام الدائرة وتعادل الشحنات.</li>
-</ul>
-<h2>ماذا يحدث؟</h2>
-<ul>
-<li>المصعد (الأنود): تحدث عنده الأكسدة، وهو قطب سالب في الخلية الجلفانية: Zn → Zn<sup>2+</sup> + 2e<sup>-</sup>.</li>
-<li>المهبط (الكاثود): يحدث عنده الاختزال وهو موجب: Cu<sup>2+</sup> + 2e<sup>-</sup> → Cu.</li>
-<li>الإلكترونات تتحرك في السلك الخارجي من المصعد إلى المهبط، والتيار الكهربي عكس ذلك.</li>
-<li>تقل كتلة قطب الخارصين وتزيد كتلة قطب النحاس.</li>
-</ul>
-<h2>رمز الخلية</h2>
-<div class="eq">Zn | Zn<sup>2+</sup> || Cu<sup>2+</sup> | Cu</div>
-<p>تُكتب المصعد على اليسار والمهبط على اليمين، والخطان المزدوجان يمثلان القنطرة الملحية.</p>
-<h2>وظيفة القنطرة</h2>
-<p>تسمح بمرور الأيونات فتحافظ على تعادل المحلولين، فلو لم توجد تتوقف الخلية سريعًا.</p>
-<div class="box">سؤال: ماذا يحدث لتركيز Zn<sup>2+</sup> في الخلية مع الزمن؟ يزداد لأن الخارصين يتأكسد ويذوب.</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="2" data-e="الأنود أكسدة."><b>1) عند المصعد تحدث</b><label><input type="radio" name="q0" value="1"> اختزال</label><label><input type="radio" name="q0" value="2"> أكسدة</label><label><input type="radio" name="q0" value="3"> تعادل</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="من القطب السالب للموجب."><b>2) تتحرك الإلكترونات في السلك من</b><label><input type="radio" name="q1" value="1"> المهبط إلى المصعد</label><label><input type="radio" name="q1" value="2"> المصعد إلى المهبط</label><label><input type="radio" name="q1" value="3"> القنطرة</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="تسمح بحركة الأيونات."><b>3) وظيفة القنطرة الملحية</b><label><input type="radio" name="q2" value="1"> تزيد الكتلة</label><label><input type="radio" name="q2" value="2"> تحافظ على تعادل الشحنات</label><label><input type="radio" name="q2" value="3"> تسخن الخلية</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="chem-21-electrolysis.html">التحليل الكهربي</a></li><li><a href="chem-19-balancing-redox.html">موازنة معادلات الأكسدة والاختزال</a></li><li><a href="chem-22-faraday.html">قانونا فاراداي</a></li><li><a href="chemistry.html#lessons">كل دروس الكيمياء</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="chem-19-balancing-redox.html">الدرس السابق</a><a href="chemistry.html#lessons">كل دروس الكيمياء</a><a href="chem-21-electrolysis.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الكيمياء - الدرس 20</div><h1>الخلايا الجلفانية (الفولتية)</h1><div class="note">مكونات الخلية الجلفانية ورمزها واتجاه الإلكترونات.</div><h3>الشرح</h3>
+<p>الخلية الجلفانية جهاز بيحول الطاقة الكيميائية لطاقة كهربائية من خلال تفاعل أكسدة واختزال بيحصل في نصفين منفصلين. الفصل ده هو اللي بيخلي الإلكترونات تمشي في سلك خارجي بدل ما تنتقل مباشرة بين المتفاعلات.</p>
+<p>الخلية بتتكون من قطبين، كل قطب مغموس في محلول إلكتروليت. القطب اللي بيحصل عنده أكسدة اسمه الأنود وسالب الشحنة، والقطب اللي بيحصل عنده اختزال اسمه الكاثود وموجب الشحنة. الإلكترونات بتسير في السلك الخارجي من الأنود للكاثود.</p>
+<p>قنطرة الملح وظيفتها إكمال الدائرة والحفاظ على التعادل الكهربي في المحلولين. من غيرها بيتراكم الشحن ويتوقف التفاعل بسرعة. الأيونات السالبة بتتحرك ناحية الأنود والأيونات الموجبة ناحية الكاثود.</p>
+<p>القوة الدافعة الكهربية للخلية بتتحسب من فرق جهد القطبين القياسيين. جهد الاختزال القياسي لكل قطب معروف، وفرق الجهد بين الكاثود والأنود بيدينا القوة الدافعة. لو الناتج موجب، فالتفاعل تلقائي.</p>
+<p>كل قطب ليه جهد اختزال قياسي مقاس بالنسبة لقطب الهيدروجين القياسي اللي جهده صفر. ترتيب الأقطاب حسب جهود الاختزال بيدينا سلسلة النشاط الكهروكيميائي، والفلز الأعلى في السلسلة بيختزل الأيونات اللي تحته.</p>
+<p>فيه خلايا مشهورة زي خلية دانيال، اللي فيها قطب زنك في محلول كبريتات الزنك وقطب نحاس في محلول كبريتات النحاس. الزنك بيتأكسد والنحاس بيترسب على القطب، والجهد الناتج حوالي ١٫١ فولت.</p>
+<h3>القوانين</h3>
+<div class="eq">القوة الدافعة الكهربية = جهد الكاثود − جهد الأنود</div>
+<div class="eq">الأنود = أكسدة = سالب، الكاثود = اختزال = موجب</div>
+<div class="eq">الإلكترونات تسير من الأنود إلى الكاثود في السلك الخارجي</div>
+<div class="eq">الخلية تلقائية لو القوة الدافعة موجبة</div>
+<h3>مثال محلول خطوة بخطوة</h3>
+<p>خلية من قطب زنك جهده القياسي سالب ٠٫٧٦ فولت وقطب نحاس جهده موجب ٠٫٣٤ فولت. احسب القوة الدافعة الكهربية وحدد الأنود والكاثود.</p>
+<p>الخطوة الأولى: القطب اللي جهده أقل هو الأنود، فالنحاس كاثود والزنك أنود.</p>
+<p>الخطوة الثانية: القوة الدافعة = جهد الكاثود − جهد الأنود = ٠٫٣٤ − (سالب ٠٫٧٦).</p>
+<p>الخطوة الثالثة: طرح عدد سالب بيبقى جمع، فالناتج ٠٫٣٤ + ٠٫٧٦ = ١٫١ فولت.</p>
+<p>الخطوة الرابعة: الناتج موجب، فالتفاعل تلقائي، والزنك بيتأكسد والزنك أيونات بتتكون في المحلول، وأيونات النحاس بتترسب على القطب.</p>
+<h3>سؤال على نمط الامتحان</h3>
+<p>السؤال: في خلية جلفانية، ليه الإلكترونات مش بتنتقل مباشرة بين المتفاعلين، وليه لازم تكون فيه قنطرة ملح؟</p>
+<p>الحل: الفصل بين نصفي التفاعل بيجبر الإلكترونات على المرور في السلك الخارجي، وده اللي بيحول الطاقة الكيميائية لطاقة كهربائية.</p>
+<p>قنطرة الملح بتسمح بانتقال الأيونات وتحفظ التعادل الكهربي في المحلولين، فبتمنع تراكم الشحنة اللي بيوقف التفاعل.</p>
+<p>لو شلناها، بيتوقف مرور التيار بعد لحظات قصيرة لأن أحد المحلولين بيتراكم فيه شحنة موجبة والتاني سالبة.</p>
+<h3>غلطة شائعة</h3>
+<p>الغلطة الأولى عكس اتجاه الإلكترونات، فيبقى الطالب فاكر إنها بتمشي من الكاثود للأنود. الغلطة التانية اعتبار الأنود موجبًا، والصحيح إنه سالب في الخلية الجلفانية. الغلطة التالتة طرح الجهدين بدون مراعاة الإشارة السالبة للأنود. والغلطة الرابعة الاعتقاد إن قنطرة الملح مصدر للكهرباء، وهي مجرد وسيلة لإكمال الدائرة.</p>
+<h3>تدريبات</h3>
+<div class="box">تدريب ١: قطب جهده سالب ٠٫٤٤ وقطب جهده موجب ٠٫٨٠، احسب القوة الدافعة. الحل: ١٫٢٤ فولت.</div>
+<div class="box">تدريب ٢: ليه الزنك بيعمل أنود في خلية دانيال؟ الحل: لأن جهده أقل، فبيتأكسد ويفقد إلكترونات.</div>
+<div class="box">تدريب ٣: إيه اللي يحصل لو عكسنا اتجاه خلية جلفانية في دائرة؟ الحل: محتاج مصدر خارجي، وتتحول لخلية تحليل كهربي.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="الأكسدة بتحدث عند الأنود اللي بيفقد إلكترونات."><b>1) القطب الذي تحدث عنده الأكسدة</b><label><input type="radio" name="q0" value="1"> الكاثود</label><label><input type="radio" name="q0" value="2"> الأنود</label><label><input type="radio" name="q0" value="3"> قنطرة الملح</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="الإلكترونات بتخرج من مكان الأكسدة."><b>2) اتجاه حركة الإلكترونات في السلك الخارجي</b><label><input type="radio" name="q1" value="1"> من الأنود إلى الكاثود</label><label><input type="radio" name="q1" value="2"> من الكاثود إلى الأنود</label><label><input type="radio" name="q1" value="3"> مفيش حركة</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="بتحفظ التعادل بين المحلولين."><b>3) وظيفة قنطرة الملح</b><label><input type="radio" name="q2" value="1"> توليد الإلكترونات</label><label><input type="radio" name="q2" value="2"> حفظ التعادل الكهربي وإكمال الدائرة</label><label><input type="radio" name="q2" value="3"> زيادة الجهد</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="chem-19-balancing-redox.html">الدرس السابق</a><a href="chemistry.html#lessons">كل دروس الكيمياء</a><a href="chem-21-electrolysis.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>

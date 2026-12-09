@@ -69,24 +69,31 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الكيمياء - الدرس 18</div><h1>الأكسدة والاختزال وأعداد الأكسدة</h1><div class="note">قواعد حساب عدد التأكسد، تحديد العامل المؤكسد والمختزل.</div><h2>المفهوم</h2>
-<ul>
-<li>الأكسدة: فقد إلكترونات، فيزيد عدد التأكسد.</li>
-<li>الاختزال: اكتساب إلكترونات، فيقل عدد التأكسد.</li>
-<li>العملية دائمًا معًا (أكسدة واختزال في نفس الوقت).</li>
-</ul>
-<h2>قواعد عدد التأكسد</h2>
-<ul>
-<li>العنصر الحر عدد تأكسده صفر مثل O<sub>2</sub> وNa وCl<sub>2</sub>.</li>
-<li>الأيون البسيط عدد تأكسده يساوي شحنته.</li>
-<li>الهيدروجين +1 في الغالب (و −1 في الهيدريدات)، والأكسجين −2 غالبًا (و −1 في فوق الأكاسيد).</li>
-<li>مجموع الأعداد في المركب المتعادل يساوي صفرًا، وفي الأيون المركب يساوي شحنته.</li>
-</ul>
-<div class="box">عدد تأكسد Mn في KMnO<sub>4</sub>: +1 + x + 4×(−2) = 0 فـ x = +7.</div>
-<div class="box">عدد تأكسد S في SO<sub>4</sub><sup>2-</sup>: x + 4×(−2) = −2 فـ x = +6.</div>
-<h2>العامل المؤكسد والمختزل</h2>
-<ul>
-<li>العامل المؤكسد: المادة التي تُختزل (تكتسب إلكترونات).</li>
-<li>العامل المختزل: المادة التي تتأكسد (تفقد إلكترونات).</li>
-</ul>
-<div class="box">في Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu: الخارصين تأكسد من صفر إلى +2 فهو العامل المختزل، والنحاس اختزل من +2 إلى صفر فأيون النحاس عامل مؤكسد.</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="1" data-e="2 + 2x − 14 = 0 فـ x = +6."><b>1) عدد تأكسد الكروم في K2Cr2O7</b><label><input type="radio" name="q0" value="1"> +6</label><label><input type="radio" name="q0" value="2"> +7</label><label><input type="radio" name="q0" value="3"> +3</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="تتأكسد وتختزل غيرها."><b>2) المادة التي تفقد إلكترونات هي</b><label><input type="radio" name="q1" value="1"> مؤكسدة</label><label><input type="radio" name="q1" value="2"> عامل مختزل</label><label><input type="radio" name="q1" value="3"> عامل مؤكسد</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="قاعدة أساسية."><b>3) عدد تأكسد العنصر الحر</b><label><input type="radio" name="q2" value="1"> +1</label><label><input type="radio" name="q2" value="2"> صفر</label><label><input type="radio" name="q2" value="3"> −1</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="chem-19-balancing-redox.html">موازنة معادلات الأكسدة والاختزال</a></li><li><a href="chem-17-titration.html">المعايرة الحمضية القاعدية</a></li><li><a href="chem-20-galvanic-cells.html">الخلايا الجلفانية (الفولتية)</a></li><li><a href="chemistry.html#lessons">كل دروس الكيمياء</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="chem-17-titration.html">الدرس السابق</a><a href="chemistry.html#lessons">كل دروس الكيمياء</a><a href="chem-19-balancing-redox.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الكيمياء - الدرس 18</div><h1>الأكسدة والاختزال وأعداد الأكسدة</h1><div class="note">قواعد حساب عدد التأكسد، تحديد العامل المؤكسد والمختزل.</div><h3>الشرح</h3>
+<p>الأكسدة هي فقد إلكترونات، والاختزال هو كسب إلكترونات، والتفاعل اللي فيه الاتنين مع بعض اسمه تفاعل أكسدة واختزال. العملية بتحصل في نفس الوقت، لأن الإلكترونات المفقودة من مادة لازم تكتسبها مادة تانية.</p>
+<p>عدد التأكسد رقم بيمثل الشحنة الظاهرية اللي بيحملها الذرة في المركب لو افترضنا إن كل الروابط أيونية. الرقم ده أداة حسابية بتسهل تحديد هل الذرة اتأكسدت ولا اتختزلت.</p>
+<p>قواعد حسابه ثابتة: العنصر الحر عدده صفر، والأيون الأحادي عدده بيساوي شحنته، والأكسجين في أغلب مركباته سالب ٢ ما عدا فوق الأكاسيد والفلوريدات، والهيدروجين موجب ١ ما عدا الهيدريدات الفلزية، ومجموع الأعداد في المركب المتعادل صفر وفي الأيون بيساوي شحنته.</p>
+<p>العامل المؤكسد هو المادة اللي بتتختزل وبتكسب إلكترونات، فهو بيسحب الإلكترونات من غيرها ويؤكسدها. والعامل المختزل هو اللي بيتأكسد ويفقد إلكترونات. التسمية مربكة لبعض الطلبة، لكن القاعدة إن العامل المؤكسد هو اللي بيتختزل.</p>
+<p>التغير في عدد التأكسد بيدينا عدد الإلكترونات المنتقلة. الزيادة في عدد التأكسد معناها أكسدة بعدد خطوات مساوٍ لعدد الإلكترونات المفقودة، والنقصان معناه اختزال.</p>
+<p>أعداد التأكسد بتستخدم كذلك في تسمية المركبات وفي تحديد صيغة الأيونات، وكثير من مسائل الامتحان بتطلب حساب عدد تأكسد عنصر معين داخل مركب معقد.</p>
+<h3>القوانين</h3>
+<div class="eq">مجموع أعداد التأكسد في المركب المتعادل = صفر</div>
+<div class="eq">مجموع أعداد التأكسد في الأيون = شحنة الأيون</div>
+<div class="eq">عدد الإلكترونات المنتقلة = التغير في عدد التأكسد × عدد الذرات</div>
+<h3>مثال محلول خطوة بخطوة</h3>
+<p>احسب عدد تأكسد الكروم في أيون ثاني كرومات Cr₂O₇²⁻، وحدد هل هو عامل مؤكسد أم مختزل في تفاعل تحوله إلى Cr³⁺.</p>
+<p>الخطوة الأولى: مجموع الأعداد في الأيون بيساوي الشحنة، يعني سالب ٢.</p>
+<p>الخطوة الثانية: الأكسجين سبع ذرات وكل واحدة سالب ٢، فمجموعها سالب ١٤.</p>
+<p>الخطوة الثالثة: لو عدد تأكسد الكروم = ص، فـ ٢ص − ١٤ = −٢، إذن ٢ص = ١٢، وص = ٦.</p>
+<p>الخطوة الرابعة: عند التحول إلى Cr³⁺ عدد التأكسد بينزل من ٦ إلى ٣، يعني كسب إلكترونات، فهو بيتختزل وبالتالي عامل مؤكسد قوي.</p>
+<h3>سؤال على نمط الامتحان</h3>
+<p>السؤال: في التفاعل بين الحديد والكلور لتكوين كلوريد الحديد الثلاثي، حدد المادة المتأكسدة والمادة المختزلة والعامل المؤكسد.</p>
+<p>الحل: الحديد عدده صفر قبل التفاعل وموجب ٣ بعده، فهو فقد إلكترونات واتأكسد، وبالتالي هو العامل المختزل.</p>
+<p>الكلور عدده صفر قبل التفاعل وسالب ١ بعده، فهو كسب إلكترونات واتختزل، وبالتالي هو العامل المؤكسد.</p>
+<p>عدد الإلكترونات المنتقلة لكل ذرة حديد = ٣، ولكل جزيء كلور = ٢، وبالتالي المعادلة المتزنة بتحتاج ذرتي حديد وثلاث جزيئات كلور.</p>
+<h3>غلطة شائعة</h3>
+<p>الغلطة الأولى الخلط بين العامل المؤكسد والمختزل، فالطالب بيسمي المادة اللي بتتأكسد عاملًا مؤكسدًا. الغلطة التانية إعطاء الأكسجين عدد تأكسد سالب ٢ في فوق الأكاسيد زي فوق أكسيد الهيدروجين. الغلطة التالتة إهمال شحنة الأيون عند الجمع. والغلطة الرابعة نسيان ضرب التغير في عدد التأكسد بعدد الذرات وقت حساب الإلكترونات المنتقلة.</p>
+<h3>تدريبات</h3>
+<div class="box">تدريب ١: احسب عدد تأكسد الكبريت في حمض الكبريتيك. الحل: موجب ٦.</div>
+<div class="box">تدريب ٢: احسب عدد تأكسد النيتروجين في أيون النترات. الحل: موجب ٥.</div>
+<div class="box">تدريب ٣: في فوق أكسيد الهيدروجين، احسب عدد تأكسد الأكسجين. الحل: سالب ١.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="1" data-e="العنصر في حالته الحرة متعادل."><b>1) عدد تأكسد العنصر الحر</b><label><input type="radio" name="q0" value="1"> صفر</label><label><input type="radio" name="q0" value="2"> ١</label><label><input type="radio" name="q0" value="3"> شحنته</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="لأنها بتدي إلكترونات للطرف الآخر."><b>2) المادة التي تتأكسد تكون</b><label><input type="radio" name="q1" value="1"> عاملًا مؤكسدًا</label><label><input type="radio" name="q1" value="2"> عاملًا مختزلًا</label><label><input type="radio" name="q1" value="3"> كاشفًا</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="٢ص − ١٤ = −٢ فيكون ص = ٦."><b>3) في Cr₂O₇²⁻ عدد تأكسد الكروم</b><label><input type="radio" name="q2" value="1"> ٣</label><label><input type="radio" name="q2" value="2"> ٦</label><label><input type="radio" name="q2" value="3"> ٧</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="chem-17-titration.html">الدرس السابق</a><a href="chemistry.html#lessons">كل دروس الكيمياء</a><a href="chem-19-balancing-redox.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
