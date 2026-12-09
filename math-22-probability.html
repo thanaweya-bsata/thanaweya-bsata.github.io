@@ -69,21 +69,30 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 22</div><h1>الاحتمال</h1><div class="note">فضاء العينة والأحداث وقواعد الاحتمال.</div><h2>التعريف</h2>
-<p>لو كان فضاء العينة S مجموعة كل النواتج الممكنة، والحدث A مجموعة جزئية منه، فاحتمال الحدث:</p>
-<div class="eq">P(A) = عدد نواتج A ÷ عدد نواتج S</div>
-<p>بشرط تساوي فرص النواتج. والاحتمال دائمًا بين 0 و1.</p>
-<h2>القواعد</h2>
-<ul>
-<li>P(S) = 1 و P(الحدث المستحيل) = 0.</li>
-<li>الحدث المتمم: P(A′) = 1 − P(A).</li>
-<li>اتحاد حدثين: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).</li>
-<li>الحدثان المستقلان: P(A ∩ B) = P(A) × P(B).</li>
-</ul>
-<h2>أمثلة</h2>
-<div class="box">عند رمي حجر نرد مرة: احتمال عدد زوجي = 3 ÷ 6 = 1/2.</div>
-<div class="box">احتمال عدم ظهور 6 = 1 − 1/6 = 5/6.</div>
-<div class="box">عند رمي حجرين: احتمال مجموع 7. النواتج الكلية 36، والمجموع 7 يظهر في 6 نواتج، فالاحتمال 1/6.</div>
-<div class="box">من كيس فيه 4 كرات حمراء و6 زرقاء نسحب كرة: احتمال الأحمر 4/10 = 0.4.</div>
-<h2>تذكر</h2>
-<p>في السحب بدون إرجاع يتغير المقام في السحبة الثانية.</p><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="1" data-e="3 من 6."><b>1) احتمال عدد زوجي بحجر نرد</b><label><input type="radio" name="q0" value="1"> 1/2</label><label><input type="radio" name="q0" value="2"> 1/3</label><label><input type="radio" name="q0" value="3"> 1/6</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="المتمم."><b>2) P(A') عندما P(A) = 0.3</b><label><input type="radio" name="q1" value="1"> 0.7</label><label><input type="radio" name="q1" value="2"> 0.3</label><label><input type="radio" name="q1" value="3"> 0</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="6 من 36."><b>3) احتمال مجموع 7 بحجرين</b><label><input type="radio" name="q2" value="1"> 1/6</label><label><input type="radio" name="q2" value="2"> 1/12</label><label><input type="radio" name="q2" value="3"> 1/36</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="math-23-sequences-series.html">المتتابعات والمتسلسلات</a></li><li><a href="math-21-statistics.html">مقاييس النزعة المركزية والتشتت</a></li><li><a href="math-24-solid-geometry.html">المجسمات: الحجم والمساحة</a></li><li><a href="math.html#lessons">كل دروس الرياضيات</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="math-21-statistics.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-23-sequences-series.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 22</div><h1>الاحتمال</h1><div class="note">فضاء العينة والأحداث وقواعد الاحتمال.</div><h3>الشرح</h3>
+<p>الاحتمال هو مقياس لمدى إمكانية حدوث حدث، وقيمته دايمًا بين صفر وواحد. الصفر معناه حدث مستحيل، والواحد معناه حدث مؤكد. التجربة العشوائية هي أي عملية نتيجتها مش معروفة مقدمًا، وفضاء العينة هو مجموعة كل النواتج الممكنة.</p>
+<p>الحدث هو أي مجموعة جزئية من فضاء العينة. ولو كانت كل النواتج متساوية الاحتمال، فاحتمال الحدث بيساوي عدد النواتج الملائمة مقسومة على العدد الكلي للنواتج. الطريقة دي أبسط طريقة حسابية، لكن شرطها الأساسي إن النواتج متساوية الاحتمال، وده اللي بيتنسى كتير.</p>
+<p>احتمال الحدث المتمم هو واحد ناقص احتمال الحدث الأصلي، والقاعدة دي بتوفر وقت كبير في المسائل اللي بتسأل عن "على الأقل" أو "ليس". احتمال اتحاد حدثين بيساوي مجموع احتمالاتهما ناقص احتمال تقاطعهما، والطرح ده ضروري عشان ما نعدش النواتج المشتركة مرتين.</p>
+<p>لو الحدثان متنافيان، يعني مش ممكن يحدثوا مع بعض، فاحتمال تقاطعهما صفر، وساعتها احتمال الاتحاد بيساوي مجموع الاحتمالين مباشرة. ولو الحدثان مستقلان، يعني حدوث واحد ما بيأثرش على احتمال التاني، فاحتمال تقاطعهما بيساوي حاصل ضرب الاحتمالين.</p>
+<p>التمييز بين المتنافي والمستقل هو أهم نقطة في الباب، لأنهما مفهومان مختلفان تمامًا: المتنافي عن الحدوث معًا، والمستقل عن التأثير على الاحتمال.</p>
+<h3>القوانين</h3>
+<div class="eq">احتمال الحدث = عدد النواتج الملائمة ÷ العدد الكلي للنواتج</div>
+<div class="eq">احتمال المتمم = 1 − احتمال الحدث</div>
+<div class="eq">احتمال الاتحاد = احتمال الأول + احتمال الثاني − احتمال التقاطع</div>
+<div class="eq">للأحداث المستقلة: احتمال التقاطع = حاصل ضرب الاحتمالين</div>
+<h3>مثال محلول خطوة بخطوة</h3>
+<p>في كيس 5 كرات حمراء و3 كرات زرقاء و2 كرة بيضاء. سحبت كرة عشوائيًا. أوجد احتمال أن تكون حمراء أو زرقاء.</p>
+<p>الخطوة الأولى: العدد الكلي للكرات = 5 + 3 + 2 = 10.</p>
+<p>الخطوة الثانية: عدد النواتج الملائمة = 5 + 3 = 8.</p>
+<p>الخطوة الثالثة: الاحتمال = 8 ÷ 10 = 0.8.</p>
+<p>وبطريقة تانية: احتمال الأحمر 0.5 واحتمال الأزرق 0.3، والحدثان متنافيان لأنه مش ممكن كرة واحدة تكون حمراء وزرقاء، إذن الاحتمال = 0.5 + 0.3 = 0.8، وهي نفس النتيجة.</p>
+<h3>سؤال على نمط الامتحان</h3>
+<p>السؤال: ألقي حجر نرد مرتين. أوجد احتمال أن يظهر الرقم 6 في الرميتين، ثم أوجد احتمال أن يظهر 6 في الرمية الأولى فقط.</p>
+<p>الحل: فضاء العينة 36 ناتجًا. احتمال ظهور 6 في الرمية الواحدة = 1 ÷ 6، والرميتان مستقلتان، إذن احتمال الستتين = (1÷6) × (1÷6) = 1 ÷ 36.</p>
+<p>لاحتمال 6 في الأولى فقط: احتمال 6 في الأولى (1÷6) مضروب في احتمال عدم ظهور 6 في الثانية (5÷6) = 5 ÷ 36.</p>
+<p>لاحظ الفرق: الحالة التانية فيها شرط على الرمية التانية، فما ينفعش نضرب 1÷6 في 1÷6.</p>
+<h3>غلطة شائعة</h3>
+<p>الغلطة الأولى الخلط بين المتنافي والمستقل، فيستخدم قاعدة الضرب في أحداث متنافية أو العكس. الغلطة التانية نسيان طرح احتمال التقاطع في قاعدة الاتحاد، فتطلع النتيجة أكبر من الواحد أحيانًا. والغلطة التالتة استخدام قانون النواتج المتساوية الاحتمال مع نرد أو قطع غير منتظمة، والقانون ساعتها غير صالح.</p>
+<h3>تدريبات</h3>
+<div class="box">تدريب 1: ما احتمال ظهور عدد زوجي عند إلقاء حجر نرد؟ الحل: النواتج الملائمة 2، 4، 6، إذن 3 ÷ 6 = 0.5.</div>
+<div class="box">تدريب 2: احتمال أن ينجح طالب 0.7. ما احتمال أن يفشل؟ الحل: 1 − 0.7 = 0.3.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="الحدث المؤكد يقع دائمًا."><b>1) احتمال الحدث المؤكد يساوي</b><label><input type="radio" name="q0" value="1"> صفر</label><label><input type="radio" name="q0" value="2"> 1</label><label><input type="radio" name="q0" value="3"> 0.5</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="التقاطع صفر فتُحذف الحد الأخير من القانون."><b>2) احتمال اتحاد حدثين متنافيين يساوي</b><label><input type="radio" name="q1" value="1"> حاصل ضربهما</label><label><input type="radio" name="q1" value="2"> مجموع احتمالاتهما</label><label><input type="radio" name="q1" value="3"> الفرق بينهما</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الاستقلال يعني ضرب الاحتمالين."><b>3) إذا كان أ و ب مستقلين فإن احتمال تقاطعهما</b><label><input type="radio" name="q2" value="1"> صفر</label><label><input type="radio" name="q2" value="2"> حاصل ضرب الاحتمالين</label><label><input type="radio" name="q2" value="3"> مجموع الاحتمالين</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-21-statistics.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-23-sequences-series.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>

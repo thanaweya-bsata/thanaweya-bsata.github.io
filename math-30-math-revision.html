@@ -69,22 +69,31 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 30</div><h1>مراجعة شاملة للتفاضل والتكامل</h1><div class="note">مسائل مختلطة مع خطوات الحل.</div><h2>خريطة المادة</h2>
-<ul>
-<li>النهايات والمشتقة من التعريف.</li>
-<li>قواعد الاشتقاق والسلسلة والضرب والقسمة.</li>
-<li>تطبيقات: المماس والعمودي، القيم العظمى والصغرى، المعدلات المرتبطة، رسم المنحنيات.</li>
-<li>التكامل: غير المحدود، المحدود، المساحات، التعويض، التجزئة.</li>
-</ul>
-<h2>مسائل محلولة</h2>
-<div class="box">اشتق y = (x² + 1)(3x − 2): y′ = 2x(3x − 2) + 3(x² + 1) = 6x² − 4x + 3x² + 3 = 9x² − 4x + 3.</div>
-<div class="box">أوجد قيم x التي عندها مماس y = x³ − 6x² + 9x أفقيًا: y′ = 3x² − 12x + 9 = 0، بالقسمة على 3: x² − 4x + 3 = 0 فـ x = 1 أو x = 3.</div>
-<div class="box">احسب ∫ من 0 إلى 2 لـ (x³ + 1) dx = [x⁴÷4 + x] من 0 إلى 2 = 4 + 2 = 6.</div>
-<div class="box">المساحة بين y = 4 − x² ومحور x: نقط التقاطع ±2، والمساحة = ∫ من −2 إلى 2 لـ (4 − x²) dx = [4x − x³÷3] = (8 − 8/3) − (−8 + 8/3) = 32/3 وحدة مربعة.</div>
-<h2>نصائح الامتحان</h2>
-<ul>
-<li>اكتب القانون قبل التعويض.</li>
-<li>راقب الوحدات والإشارات.</li>
-<li>في مسائل المساحة حدد الأعلى والأسفل قبل التكامل.</li>
-<li>راجع النتيجة بالاشتقاق العكسي عندما يكون ممكنًا.</li>
-</ul><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="1" data-e="قاعدة الضرب مع الفك."><b>1) مشتقة (x²+1)(3x−2)</b><label><input type="radio" name="q0" value="1"> 9x² − 4x + 3</label><label><input type="radio" name="q0" value="2"> 6x² + 3</label><label><input type="radio" name="q0" value="3"> 3x² − 4x</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="حل المعادلة التربيعية."><b>2) مماس y = x³ − 6x² + 9x أفقي عند</b><label><input type="radio" name="q1" value="1"> 1 و 3</label><label><input type="radio" name="q1" value="2"> 0 و 3</label><label><input type="radio" name="q1" value="3"> 2 فقط</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="التكامل المحدود."><b>3) مساحة 4 − x² بين −2 و2</b><label><input type="radio" name="q2" value="1"> 32/3</label><label><input type="radio" name="q2" value="2"> 16/3</label><label><input type="radio" name="q2" value="3"> 8</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="math-29-integration-parts.html">التكامل بالتجزئة</a></li><li><a href="math-28-differentials.html">التفاضل والتقريب</a></li><li><a href="math-27-limits-infinity-continuity.html">النهايات عند اللانهاية والاتصال</a></li><li><a href="math.html#lessons">كل دروس الرياضيات</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="math-29-integration-parts.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><span></span></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+</script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 30</div><h1>مراجعة شاملة للتفاضل والتكامل</h1><div class="note">مسائل مختلطة مع خطوات الحل.</div><h3>الشرح</h3>
+<p>المراجعة الشاملة هدفها ربط أبواب التفاضل والتكامل ببعضها، لأن أسئلة الامتحان بتيجي مختلطة ومش مرتبة بالباب. المسألة الواحدة ممكن تطلب إيجاد المشتقة، وبعدها النقاط الحرجة، وبعدها المساحة تحت المنحنى.</p>
+<p>أول خطوة في أي مسألة مختلطة هي تحديد المطلوب بالظبط: مشتقة، أم قيمة عظمى، أم مساحة، أم معادلة مماس. التحديد الغلط بيخلي الطالب يستخدم أداة صح في مكان غلط، وده أشهر سبب لضياع الدرجات.</p>
+<p>بعد تحديد المطلوب، نختار الأداة: قاعدة السلسلة لو فيه دالة داخل دالة، قاعدة الضرب أو القسمة لو فيه حاصل ضرب أو قسمة، التعويض في التكامل لو فيه دالة ومشتقتها، والتجزئة لو فيه حاصل ضرب دالتين مختلفتين في النوع.</p>
+<p>في المسائل اللي فيها أكثر من مطلوب، بنرتب الخطوات منطقيًا: المشتقة الأول، بعدها النقاط الحرجة، بعدها القيم، وأخيرًا الرسم أو المساحة. ولازم نراجع الوحدات والحدود في كل خطوة، خصوصًا في التكامل المحدود.</p>
+<p>التحقق من الإجابة هو الخطوة اللي بتفرق بين طالب جايب الدرجة الكاملة وطالب قريب منها. التحقق في التفاضل باشتقاق الناتج أو التعويض في المعادلة الأصلية، وفي التكامل باشتقاق الناتج للتأكد إنه بيرجع للدالة الأصلية.</p>
+<p>إدارة الوقت في المراجعة جزء من الحل: نبدأ بالأسئلة اللي بنعرفها بسرعة، وبعدين نرجع للطويلة، ونسيب مساحة للمراجعة النهائية.</p>
+<h3>القوانين</h3>
+<div class="eq">مشتقة الدالة المركبة = مشتقة الخارج × مشتقة الداخل</div>
+<div class="eq">المساحة تحت منحنى = تكامل من أ إلى ب لـ د(س) دس</div>
+<div class="eq">القيمة العظمى أو الصغرى من دَ(س) = 0 مع اختبار المشتقة الثانية</div>
+<h3>مثال محلول خطوة بخطوة</h3>
+<p>أوجد القيمة العظمى والصغرى للدالة د(س) = س³ − 3س + 2 على الفترة [0، 2]، ثم احسب المساحة تحت المنحنى على نفس الفترة.</p>
+<p>الخطوة الأولى: المشتقة = 3س² − 3 = 0 عند س = ±1، والقيمة المقبولة داخل الفترة هي س = 1.</p>
+<p>الخطوة الثانية: د(0) = 2، و د(1) = 1 − 3 + 2 = 0، و د(2) = 8 − 6 + 2 = 4.</p>
+<p>الخطوة الثالثة: القيمة العظمى على الفترة هي 4 عند س = 2، والصغرى 0 عند س = 1.</p>
+<p>الخطوة الرابعة: المساحة = تكامل من 0 إلى 2 لـ (س³ − 3س + 2) دس = [س⁴÷4 − 3س²÷2 + 2س] من 0 إلى 2 = (4 − 6 + 4) = 2 وحدة مساحة.</p>
+<h3>سؤال على نمط الامتحان</h3>
+<p>السؤال: أوجد معادلة المماس لمنحنى د(س) = س³ − 3س + 2 عند النقطة التي فيها س = 2، ثم أوجد مساحة المثلث المكون من هذا المماس والمحورين.</p>
+<p>الحل: د(2) = 4، والمشتقة عند س = 2 تساوي 3 × 4 − 3 = 9.</p>
+<p>معادلة المماس: ص − 4 = 9(س − 2)، أي ص = 9س − 14.</p>
+<p>التقاطع مع محور الصادات عند ص = −14، ومع محور السينات عند س = 14 ÷ 9 ≈ 1.56.</p>
+<p>المساحة = نصف × 1.56 × 14 ≈ 10.9 وحدة مساحة، وتؤخذ بالقيمة المطلقة لأن المثلث تحت المحور.</p>
+<h3>غلطة شائعة</h3>
+<p>الغلطة الأولى استخدام المشتقة لحساب المساحة، أو التكامل لحساب الميل. الغلطة التانية إهمال حدود الفترة في مسائل القيم العظمى المطلقة، والطرف ممكن يحمل أكبر قيمة. والغلطة التالتة إن الطالب ما يتحققش من إجابته، فيسيب خطأ حسابي بسيط يضيع عليه درجة كاملة.</p>
+<h3>تدريبات</h3>
+<div class="box">تدريب 1: أوجد مشتقة د(س) = (س² + 1)³. الحل: 3(س² + 1)² × 2س = 6س(س² + 1)².</div>
+<div class="box">تدريب 2: احسب تكامل من 0 إلى 1 لـ (3س² + 2س) دس. الحل: [س³ + س²] من 0 إلى 1 = 2.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="المساحة تكامل محدد."><b>1) المساحة تحت المنحنى تُحسب بـ</b><label><input type="radio" name="q0" value="1"> المشتقة</label><label><input type="radio" name="q0" value="2"> التكامل المحدود</label><label><input type="radio" name="q0" value="3"> النهاية عند اللانهاية</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="يجب مقارنة الطرفين أيضًا."><b>2) القيمة العظمى المطلقة على فترة مغلقة تُبحث في</b><label><input type="radio" name="q1" value="1"> النقاط الحرجة فقط</label><label><input type="radio" name="q1" value="2"> النقاط الحرجة وطرفي الفترة</label><label><input type="radio" name="q1" value="3"> طرفي الفترة فقط</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="نضرب في مشتقة الداخل 2س."><b>3) مشتقة (س² + 1)³ تساوي</b><label><input type="radio" name="q2" value="1"> 3(س² + 1)²</label><label><input type="radio" name="q2" value="2"> 6س(س² + 1)²</label><label><input type="radio" name="q2" value="3"> 6س(س² + 1)³</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-29-integration-parts.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><span></span></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
