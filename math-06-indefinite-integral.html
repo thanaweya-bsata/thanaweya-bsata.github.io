@@ -71,17 +71,17 @@ gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
 </script></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div>
 <div class="box">تدريب ٥: تحقق من صحة تكامل 6x² dx = 2x³ + C. الحل: مشتقة 2x³ = 6x²، فالنتيجة صحيحة.</div>
-<div class="box">تدريب ٦: ليه تكامل 1 ÷ x مش x⁰ ÷ 0؟ الحل: لأن القسمة على صفر غير معرّفة، فالحالة دي ناتجها ln|x| + C.</div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 6</div><h1>التكامل غير المحدود</h1><div class="note">التكامل كعملية عكسية للاشتقاق، وقواعد التكامل الأساسية، وثابت التكامل.</div><h2>الشرح</h2>
+<div class="box">تدريب ٦: ليه تكامل 1 ÷ x مش x⁰ ÷ 0؟ الحل: لأن القسمة على صفر غير معرّفة، فالحالة دي ناتجها ln|x| + C.</div></div></header><main><div class="lesson"><div class="lm">الرياضيات - الدرس 6</div><h1>التكامل غير المحدود</h1><div class="note">التكامل كعملية عكسية للاشتقاق، وقواعد التكامل الأساسية، وثابت التكامل.</div><h3>الشرح</h3>
 <p>التكامل غير المحدود هو العملية العكسية للاشتقاق. لما نشتق x² بنحصل على 2x، فلما نشوف 2x ونسأل عن الدالة اللي مشتقتها 2x، الإجابة هي x² زائد أي ثابت. السبب إن أي ثابت مشتقته صفر، فكل الدوال x² + 5 و x² − 3 و x² + 100 ليها نفس المشتقة. عشان كده بنكتب ثابت التكامل C في نهاية كل تكامل غير محدود، ونسيانه بيخصم درجات كاملة في الامتحان.</p>
 <p>الرمز المستخدم هو علامة التكامل وبعدها الدالة وبعدها dx، وده بيعني إننا بنكامل بالنسبة للمتغير x. الناتج بيسمى الدالة الأصلية أو المشتقة العكسية.</p>
 <p>قواعد التكامل بسيطة ومباشرة: تكامل x^n يساوي x^(n+1) ÷ (n+1) بشرط إن n لا تساوي سالب واحد، لأن الحالة دي بتدينا لوغاريتم. تكامل الثابت k يساوي kx. تكامل المجموع يساوي مجموع التكاملات. وتكامل e^x هو e^x، وتكامل 1 ÷ x هو ln المطلق لـx. وتكامل جا x هو سالب جتا x، وتكامل جتا x هو جا x، والإشارات دي بتنسى كتير.</p>
 <p>فيه نقطة مهمة: التكامل مش بيحافظ على الصورة زي الاشتقاق. الاشتقاق بيطلع دالة أبسط في الغالب، لكن التكامل ممكن يطلب منك تعيد كتابة الدالة الأول في صورة قوى أو تفك أقواس قبل ما تكامل.</p>
-<h2>القوانين</h2>
+<h3>القوانين</h3>
 <div class="eq">تكامل x^n dx = x^(n+1) ÷ (n + 1) + C، بشرط n ≠ −1</div>
 <div class="eq">تكامل 1 ÷ x dx = ln|x| + C</div>
 <div class="eq">تكامل e^x dx = e^x + C</div>
 <div class="eq">تكامل جا x dx = −جتا x + C، وتكامل جتا x dx = جا x + C</div>
-<h2>مثال محلول خطوة بخطوة</h2>
+<h3>مثال محلول خطوة بخطوة</h3>
 <p>أوجد تكامل (6x² − 4x + 5) dx.</p>
 <p>الخطوة الأولى: نكامل كل حد على حدة.</p>
 <p>الخطوة الثانية: تكامل 6x² هو 6 × x³ ÷ 3 = 2x³.</p>
@@ -89,29 +89,29 @@ gtag('config', 'G-W55D2PLQGK');
 <p>الخطوة الرابعة: تكامل 5 هو 5x.</p>
 <p>الخطوة الخامسة: نجمع ونضيف الثابت: 2x³ − 2x² + 5x + C.</p>
 <p>للتحقق نشتق الناتج: 6x² − 4x + 5، وهي الدالة الأصلية بالظبط، فالنتيجة صحيحة.</p>
-<h2>سؤال على نمط الامتحان</h2>
+<h3>سؤال على نمط الامتحان</h3>
 <p>السؤال: أوجد الدالة f التي تحقق f′(x) = 3x² − 2x + 1 وعلمًا بأن f(1) = 4.</p>
 <p>الحل: نكامل المشتقة أولًا: f(x) = x³ − x² + x + C.</p>
 <p>نستخدم الشرط المعطى: f(1) = 1 − 1 + 1 + C = 1 + C، وبما أن f(1) = 4 فإن C = 3.</p>
 <p>إذن الدالة هي f(x) = x³ − x² + x + 3. لاحظ إن الشرط الابتدائي هو اللي بيحدد قيمة الثابت، ومن غيره فيه عدد لا نهائي من الحلول.</p>
-<h2>قواعد التكامل الأساسية في جدول</h2>
+<h3>قواعد التكامل الأساسية في جدول</h3>
 <p>محتاج تحفظ قواعد التكامل زي ما حفظت قواعد الاشتقاق، بس بالعكس. تكامل x^n = x^(n+1) ÷ (n+1) + C، وتكامل ١ ÷ x = ln|x| + C، وتكامل e^x = e^x + C، وتكامل جا x = سالب جتا x + C، وتكامل جتا x = جا x + C. ولأي ثابت مضروب في دالة، الثابت بيطلع بره علامة التكامل.</p>
 <div class="eq">∫ x^n dx = x^(n+1) ÷ (n+1) + C</div>
 <div class="eq">∫ (1 ÷ x) dx = ln|x| + C</div>
 <div class="eq">∫ جا x dx = − جتا x + C</div>
-<h2>إيجاد الثابت C من شرط ابتدائي</h2>
+<h3>إيجاد الثابت C من شرط ابتدائي</h3>
 <p>لما المسألة تديك قيمة الدالة عند نقطة، بتستخدمها لإيجاد C. مثال: f′(x) = 2x وf(1) = 5. التكامل بيدي f(x) = x² + C. بالتعويض: 5 = 1 + C، إذن C = 4، والدالة f(x) = x² + 4. النوع ده من المسائل بيتكرر كتير في الامتحان، والغلطة الشائعة إن الطالب ينسى التعويض ويسيب C رمز.</p>
-<h2>تحويل الصورة قبل التكامل</h2>
+<h3>تحويل الصورة قبل التكامل</h3>
 <p>زي الاشتقاق بالظبط، لازم تحوّل الجذور والكسور لصورة أس قبل التكامل. الجذر التربيعي لـx هو x^(1÷2)، وتكامله (2÷3)x^(3÷2). و١ ÷ x² هو x^(−2)، وتكامله −x^(−1) يعني −١ ÷ x. ولو الحد مش في الصورة القياسية، حوّله الأول وبعدين كامل.</p>
-<h2>إزاي تتأكد إن التكامل صح؟</h2>
+<h3>إزاي تتأكد إن التكامل صح؟</h3>
 <p>أسهل تحقق إنك تشتق الناتج وترجع للدالة الأصلية. لو كاملت 3x² وطلع لك x³ + C، اشتق x³ هيرجع لك 3x²، فالنتيجة صح. الطريقة دي بتوفر وقت في الامتحان وبتمنع أخطاء إشارة أو أس، وخصوصًا في تكامل الدوال المثلثية اللي فيها سالب.</p>
 <p>خد بالك من حالة خاصة: تكامل x^(−1) مش داخل في قاعدة القوى، لأن القسمة على صفر مش ممكنة، وبدلها الناتج لوغاريتم طبيعي. والنوع ده بيسألوا عنه في مسائل التكامل اللي فيها كسور.</p>
-<h2>خطوات مرتبة لأي مسألة تكامل</h2>
+<h3>خطوات مرتبة لأي مسألة تكامل</h3>
 <p>أول خطوة: بسّط الدالة وحوّل كل جذر وكسر لصورة أس. تاني خطوة: فك الأقواس لو فيه حاصل ضرب، لأن التكامل مش بيتوزع على الضرب زي ما بيتوزع على الجمع. تالت خطوة: كامل كل حد لوحده بالجدول. رابع خطوة: اضرب في الثابت اللي بره علامة التكامل. خامس خطوة: اكتب C، وبعدها لو فيه شرط ابتدائي عوّض فيه عشان تحدد قيمة الثابت.</p>
-<h2>غلطة شائعة</h2>
+<h3>غلطة شائعة</h3>
 <p>الغلطة الأولى نسيان ثابت التكامل C، وده أشهر خطأ في الامتحانات. الغلطة التانية في تكامل 1 ÷ x: الطالب بيعاملها بقاعدة القوى ويطلع x⁰ ÷ 0، وده غير معرف، والصحيح إنها لوغاريتم. الغلطة التالتة في الإشارات: تكامل جا x هو سالب جتا x وليس جتا x. والغلطة الرابعة إنه ينسى يقسم على الأس الجديد بعد الزيادة، فيكتب تكامل x² كأنه x³ بدل x³ ÷ 3.</p>
-<h2>تدريبات</h2>
+<h3>تدريبات</h3>
 <div class="box">تدريب 1: أوجد تكامل (4x³ + 2 ÷ x) dx. الحل: x⁴ + 2 ln|x| + C.</div>
 <div class="box">تدريب ٣: أوجد تكامل (1 ÷ x²) dx. الحل: نحولها لـx^(−2)، فالتكامل = −x^(−1) + C = −1 ÷ x + C.</div>
 <div class="box">تدريب ٤: f′(x) = 3x² وf(2) = 10. أوجد f(x). الحل: f(x) = x³ + C، وبالتعويض 10 = 8 + C، إذن C = 2 وf(x) = x³ + 2.</div>
-<div class="box">تدريب 2: أوجد تكامل جتا x dx. الحل: جا x + C، وبالتحقق نشتق جا x فنحصل على جتا x.</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="2" data-e="كل الدوال التي تختلف بثابت لها نفس المشتقة."><b>1) ثابت التكامل C يضاف لأن</b><label><input type="radio" name="q0" value="1"> الدالة الأصلية واحدة فقط</label><label><input type="radio" name="q0" value="2"> مشتقة أي ثابت تساوي صفرًا</label><label><input type="radio" name="q0" value="3"> التكامل غير معرف</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="نزيد الأس واحدًا ونقسم على الأس الجديد."><b>2) تكامل x³ dx يساوي</b><label><input type="radio" name="q1" value="1"> 3x² + C</label><label><input type="radio" name="q1" value="2"> x⁴ ÷ 4 + C</label><label><input type="radio" name="q1" value="3"> 4x⁴ + C</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="الحالة الاستثنائية لقاعدة القوى تعطي لوغاريتمًا."><b>3) تكامل 1 ÷ x dx يساوي</b><label><input type="radio" name="q2" value="1"> ln</label><label><input type="radio" name="q2" value="2"> x</label><label><input type="radio" name="q2" value="3"> + C</label><label><input type="radio" name="q2" value="4"> x⁰ + C</label><label><input type="radio" name="q2" value="5"> 1 ÷ x² + C</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h2 style="margin:0 0 10px;font-size:20px">دروس قريبة</h2><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="math-07-definite-integral.html">التكامل المحدود</a></li><li><a href="math-05-max-min.html">القيم العظمى والصغرى</a></li><li><a href="math-08-area-under-curve.html">المساحة تحت المنحنى</a></li><li><a href="math.html#lessons">كل دروس الرياضيات</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="math-05-max-min.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-07-definite-integral.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+<div class="box">تدريب 2: أوجد تكامل جتا x dx. الحل: جا x + C، وبالتحقق نشتق جا x فنحصل على جتا x.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="كل الدوال التي تختلف بثابت لها نفس المشتقة."><b>1) ثابت التكامل C يضاف لأن</b><label><input type="radio" name="q0" value="1"> الدالة الأصلية واحدة فقط</label><label><input type="radio" name="q0" value="2"> مشتقة أي ثابت تساوي صفرًا</label><label><input type="radio" name="q0" value="3"> التكامل غير معرف</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="نزيد الأس واحدًا ونقسم على الأس الجديد."><b>2) تكامل x³ dx يساوي</b><label><input type="radio" name="q1" value="1"> 3x² + C</label><label><input type="radio" name="q1" value="2"> x⁴ ÷ 4 + C</label><label><input type="radio" name="q1" value="3"> 4x⁴ + C</label><div class="fb"></div></div><div class="qq" data-a="1" data-e="الحالة الاستثنائية لقاعدة القوى تعطي لوغاريتمًا."><b>3) تكامل 1 ÷ x dx يساوي</b><label><input type="radio" name="q2" value="1"> ln</label><label><input type="radio" name="q2" value="2"> x</label><label><input type="radio" name="q2" value="3"> + C</label><label><input type="radio" name="q2" value="4"> x⁰ + C</label><label><input type="radio" name="q2" value="5"> 1 ÷ x² + C</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="rel" style="margin:26px 0 8px;padding:16px 18px;border:1px solid #e2e8f5;border-radius:14px;background:#fff"><h3 style="margin:0 0 10px;font-size:20px">دروس قريبة</h3><ul style="margin:0;padding-inline-start:20px;line-height:2.1"><li><a href="math-07-definite-integral.html">التكامل المحدود</a></li><li><a href="math-05-max-min.html">القيم العظمى والصغرى</a></li><li><a href="math-08-area-under-curve.html">المساحة تحت المنحنى</a></li><li><a href="math.html#lessons">كل دروس الرياضيات</a></li><li><a href="index.html">الصفحة الرئيسية</a></li></ul></div><div class="lnav"><a href="math-05-max-min.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-07-definite-integral.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
