@@ -260,3 +260,18 @@ footer{
   .vgrid{grid-template-columns:repeat(3,1fr)}
   .vthumb{height:var(--layout-cover-height-lg)}
 }
+
+/* ---------- تصحيحات فوق الستايل القديم ---------- */
+.subjhero .note{
+  background:transparent!important;border:0!important;padding:0!important;
+  box-shadow:none!important;color:var(--color-ink-2)!important;
+}
+.vthumb::before{content:none!important;background:none!important;display:none!important}
+.now{
+  background:transparent!important;border:0!important;border-top:1px solid var(--color-line-soft)!important;
+  box-shadow:none!important;color:var(--color-brand)!important;
+  padding:var(--space-4) 0 0!important;border-radius:0!important;
+}
+.now:hover{color:#7bb8ff!important;background:transparent!important}
+.vcard{color:var(--color-ink)!important}
+.vbody p{color:var(--color-ink-muted)!important}
