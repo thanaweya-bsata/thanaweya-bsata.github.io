@@ -1,3 +1,6 @@
-/* ثانوية عامة ببساطة — الثيم الجديد تحت التطوير.
-   الملف ده متعطّل عن قصد لحد ما النسخة الكاملة تخلص وتبقى شبه الملف المرجعي.
-   النسخة الكاملة محفوظة محليًا في /downloads/theme.css.bak */
+/* ثانوية عامة ببساطة — إصلاح العرض الأفقي على الموبايل.
+   الثيم الغامق تحت التطوير ومتعطّل عن قصد (النسخة في theme.css.bak). */
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe,svg{max-width:100%}
+video{height:auto}
+.lesson,main,.wrap,header,footer{max-width:100%;box-sizing:border-box}
