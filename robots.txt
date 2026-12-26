@@ -4,3 +4,4 @@ Sitemap: https://thanaweya-bsata.github.io/sitemap_index.xml
 Sitemap: https://thanaweya-bsata.github.io/sitemap.xml
 Sitemap: https://thanaweya-bsata.github.io/lamsat-gamal/sitemap.xml
 Sitemap: https://thanaweya-bsata.github.io/rahhal/sitemap.xml
+Sitemap: https://thanaweya-bsata.github.io/10th-pharmacies/sitemap.xml
