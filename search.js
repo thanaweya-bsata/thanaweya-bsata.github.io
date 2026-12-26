@@ -22,3 +22,15 @@ const I=[{"u": "arabic.html", "t": "اللغة العربية", "s": ""}, {"u": 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addGuide);
   else addGuide();
 })();
+
+
+/* GoatCounter analytics - cookie-free, no personal data */
+(function(){
+  try{
+    var g=document.createElement('script');
+    g.async=true;
+    g.setAttribute('data-goatcounter','https://thanaweyabsata.goatcounter.com/count');
+    g.src='https://gc.zgo.at/count.js';
+    document.head.appendChild(g);
+  }catch(e){}
+})();
