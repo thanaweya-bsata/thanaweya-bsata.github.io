@@ -81,16 +81,19 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
 <div><b>موفيد · MOFID</b> — منتجات رقمية للتحميل.</div>
 <div>الدفع بفودافون كاش أو إنستاباي على 01112632894 · الملف بيوصلك بعد تأكيد التحويل.</div>
 <div>بره مصر؟ <a href="https://mofed3.gumroad.com">متجر جومرود</a> بالدولار بالكارت.</div>
-<div style="margin-top:8px"><img src="https://hits.sh/thanaweya-bsata.github.io/store.svg?style=flat-square&label=visits" alt="" width="56" height="20"></div>
-</div></footer><script id="wa-click-counter">
+<div style="margin-top:8px"><span id="visits-badge" style="display:inline-block;font-size:12px;color:#5b6b7b">visits …</span></div>
+</div></footer>
+<script id="stats-counter">
 (function(){
- if(location.search.indexOf("nocount")>-1) return;
+ var NO=location.search.indexOf("nocount")>-1;
+ var B="https://abacus.jasoncameron.dev";
+ function bump(k){ if(NO) return; try{ fetch(B+"/hit/mofed-store/"+k,{mode:"cors",keepalive:true}).catch(function(){}); }catch(e){} }
+ try{ if(!NO){ fetch(B+"/hit/mofed-store/visits",{mode:"cors"}).then(function(r){return r.json()}).then(function(d){ var el=document.getElementById("visits-badge"); if(el&&d&&d.value!=null) el.textContent="visits "+d.value; }).catch(function(){}); } }catch(e){}
  document.addEventListener("click",function(e){
   var a=e.target.closest?e.target.closest('a[href*="wa.me"]'):null;
   if(!a) return;
   var isMain=a.className.indexOf("bigwa")>-1;
-  var url="https://hits.sh/thanaweya-bsata.github.io/store-"+(isMain?"wa-main":"wa-product")+".svg?label=clicks";
-  (new Image()).src=url+"&t="+Date.now();
+  bump(isMain?"wa-main":"wa-product");
  },true);
 })();
 </script>
