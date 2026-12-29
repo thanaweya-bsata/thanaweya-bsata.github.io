@@ -1,4 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>التباديل والتوافيق - الرياضيات | شرح ثانوية عامة ببساطة</title><meta name="description" content="التباديل والتوافيق: مبدأ العد وحساب عدد الطرق. إذا كان عمل يمكن تنفيذه في m طريقة وآخر في n طريقة، فعدد طرق تنفيذهما معًا = m × n. أمثلة محلولة وأسئلة للتدريب."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-25-permutations-combinations.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>التباديل والتوافيق: الفرق والقوانين | مسائل محلولة</title><meta name="description" content="التباديل والتوافيق: مبدأ العد وحساب عدد الطرق. إذا كان عمل يمكن تنفيذه في m طريقة وآخر في n طريقة، فعدد طرق تنفيذهما معًا = m × n. أمثلة محلولة وأسئلة للتدريب."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-25-permutations-combinations.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
 :root{--c:#4f46e5;--c2:#0891b2;--a:#f59e0b;--bg:#f6f9ff;--ink:#22304a;--mut:#5b6b84}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -17,6 +17,9 @@ header a:hover{background:#eef2ff}
 #res a:hover{background:#f2f6ff}
 main{max-width:1000px;margin:0 auto;padding:24px 18px 40px}
 h1{font-size:36px;font-weight:800;color:#1d2b52;line-height:1.5;margin:.3em 0}
+h2{background:none;color:#1d2b52;padding:0;font-size:25px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.6em;scroll-margin-top:90px}
+ul,ol{padding-inline-start:26px;margin:10px 0}li{margin:6px 0}
+
 h3{background:none;color:#1d2b52;padding:0;font-size:23px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.4em}
 .hero{position:relative;overflow:hidden;border-radius:22px;padding:80px 24px;box-shadow:0 10px 30px #4f46e51c;background:linear-gradient(135deg,#eef2ff,#e0f7fa 55%,#fef9c3);text-align:center}
 .hero h1{font-size:44px;margin:0;color:#1d2b52}
@@ -69,41 +72,46 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script><link rel="stylesheet" href="theme.css"></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><video controls preload="none" poster="thumb_permutations_combinations.jpg" src="vids/permutations-combinations.mp4" style="width:100%;max-width:100%;border-radius:16px;background:#0f172a"></video><div class="lm">الرياضيات - الدرس 25</div><h1>التباديل والتوافيق</h1><div class="note">الدرس الخامس والعشرون من دروس الرياضيات. التباديل والتوافيق ومبدأ العد وحساب عدد الطرق. المدة ثلاث دقائق ونصف تقريبًا.</div><h3>الشرح</h3>
+</script><link rel="stylesheet" href="theme.css"></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><video controls preload="none" poster="thumb_permutations_combinations.jpg" src="vids/permutations-combinations.mp4" style="width:100%;max-width:100%;border-radius:16px;background:#0f172a"></video><div class="lm">الرياضيات - الدرس 25</div><h1>التباديل والتوافيق</h1><div class="note">الدرس الخامس والعشرون من دروس الرياضيات. التباديل والتوافيق ومبدأ العد وحساب عدد الطرق. المدة ثلاث دقائق ونصف تقريبًا.</div><h2>الشرح</h2>
 <p>مبدأ العد الأساسي بيقول إنه لو فيه عملية ممكن تتم بعدد م من الطرق وعملية تانية بعدد ن من الطرق، فالعمليتين مع بعض ممكن يتموا بعدد م × ن من الطرق. المبدأ ده أساس كل حسابات التباديل والتوافيق، وأغلب مسائل العد بتبدأ بيه.</p>
 <p>المضروب هو حاصل ضرب كل الأعداد الصحيحة الموجبة من واحد لحد العدد نفسه، وبنرمز له بعلامة تعجب. ومضروب الصفر بيساوي واحد بالتعريف، لأن فيه طريقة واحدة بس لترتيب لا شيء.</p>
 <p>التبديل بيهتم بالترتيب، فترتيب أ ب مختلف عن ب أ. عدد تباديل ن عنصر مأخوذة ر عنصر بيساوي مضروب ن مقسوم على مضروب (ن − ر). ولو ر = ن، فكل العناصر بتترتب، وعدد الطرق بيساوي مضروب ن.</p>
 <p>التوافيق بتهتم بالاختيار بدون ترتيب، فاختيار أ و ب هو نفسه اختيار ب و أ. عدد توافيق ن عنصر مأخوذة ر عنصر بيساوي مضروب ن مقسوم على مضروب ر في مضروب (ن − ر). لاحظ إن التوفيقة أصغر من التبديل بنفس العناصر بعدد طرق ترتيب العناصر المختارة.</p>
 <p>أهم قرار في مسائل العد هو: هل الترتيب مهم أم لا؟ لو مهم، زي ترتيب أشخاص في صف أو اختيار رئيس ونائب، فالتبديل هو الأداة. ولو مش مهم، زي اختيار لجنة أو اختيار ألوان، فالتوفيق هو الأداة.</p>
 <p>خصائص مفيدة: توفيق ن في ر يساوي توفيق ن في (ن − ر)، لأن اختيار ما نأخذه هو نفسه اختيار ما نتركه. والخاصية دي بتختصر حسابات كبيرة.</p>
-<h3>القوانين</h3>
-<div class="eq">عدد التباديل: ت(ن، ر) = ن! ÷ (ن − ر)!</div>
-<div class="eq">عدد التوافيق: ق(ن، ر) = ن! ÷ (ر! × (ن − ر)!)</div>
-<div class="eq">ق(ن، ر) = ق(ن، ن − ر)</div>
-<h3>مثال محلول خطوة بخطوة</h3>
+<h2>القوانين</h2>
+<div style="overflow-x:auto;margin:14px 0">
+<table style="width:100%;border-collapse:collapse;font-size:16px;background:#fff">
+<thead><tr><th style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right;background:#eef2ff;font-weight:700">القانون أو الحالة</th><th style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right;background:#eef2ff;font-weight:700">الصيغة أو القاعدة</th></tr></thead>
+<tbody>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">عدد التباديل</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">ت(ن، ر) = ن! ÷ (ن − ر)!</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">عدد التوافيق</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">ق(ن، ر) = ن! ÷ (ر! × (ن − ر)!)</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">ق(ن، ر)</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">ق(ن، ن − ر)</td></tr>
+</tbody></table></div>
+<h2>مثال محلول خطوة بخطوة</h2>
 <p>في لجنة 8 أشخاص، نريد اختيار رئيس ونائب للرئيس. بكم طريقة يمكن ذلك؟</p>
 <p>الخطوة الأولى: نحدد هل الترتيب مهم. الرئيس والنائب منصبين مختلفين، فالترتيب مهم، إذن نستخدم التباديل.</p>
 <p>الخطوة الثانية: نطبق القانون: ت(8، 2) = 8! ÷ 6! = 8 × 7 = 56.</p>
 <p>الطريقة التانية بالتفكير المباشر: الرئيس ممكن يكون أي واحد من 8، والنائب أي واحد من السبعة الباقيين، إذن 8 × 7 = 56.</p>
-<h3>سؤال على نمط الامتحان</h3>
+<h2>سؤال على نمط الامتحان</h2>
 <p>السؤال: بكم طريقة يمكن اختيار لجنة من 3 أشخاص من بين 10 أشخاص؟</p>
 <p>الحل: اللجنة مش فيها مناصب، فالترتيب غير مهم، إذن نستخدم التوافيق.</p>
 <p>ق(10، 3) = 10! ÷ (3! × 7!) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 720 ÷ 6 = 120.</p>
 <p>ولو المطلوب كان اختيار رئيس ونائب وأمين سر، كان الترتيب مهم، والناتج يبقى ت(10، 3) = 10 × 9 × 8 = 720، وهو أكبر بست مرات، وده فرق الترتيب بين المناصب الثلاثة.</p>
-<h3>التباديل والتوافيق</h3>
+<h2>التباديل والتوافيق</h2>
 <p>التبديل بيهم بالترتيب، والتوافيق مش بيهم بالترتيب. عدد تباديل n عنصر مأخوذة r في المرة = n! ÷ (n − r)!. وعدد توافيق n عنصر مأخوذة r = n! ÷ (r!(n − r)!).</p>
 <p>والفرق العملي: لو اختيار لجنة من 3 أشخاص من 10، الترتيب مش مهم، فبنستخدم التوافيق. ولو توزيع 3 جوائز مختلفة على 10 أشخاص، الترتيب مهم، فبنستخدم التباديل.</p>
 <p>وتباديل n عنصر كلها معًا = n!. ولو فيه عناصر مكررة، بنقسم على مضروب تكرار كل عنصر. مثال: عدد ترتيبات كلمة «بابا» = 4! ÷ (2! × 2!) = 6.</p>
-<h3>قواعد مساعدة</h3>
+<h2>قواعد مساعدة</h2>
 <p>0! = 1 بالتعريف، وده أساسي في الحساب. والتوفيق nCr = nC(n−r)، لأن اختيار r عنصر معناه ترك n−r. والعلاقة بين التباديل والتوافيق: nPr = nCr × r!.</p>
 <p>وفي مسائل الاحتمال، عدد النواتج الكلية والمواتية بيتحسب بالتباديل أو التوافيق حسب نوع المسألة: لو السحب بالترتيب فتباديل، ولو بدون ترتيب فتوافيق.</p>
-<h3>أمثلة محلولة</h3>
+<h2>أمثلة محلولة</h2>
 <p>مثال أول: عدد طرق اختيار 3 طلاب من 8 = 8! ÷ (3! × 5!) = 56.</p>
 <p>مثال تاني: عدد طرق ترتيب 4 كتب على رف = 4! = 24.</p>
 <p>مثال تالت: عدد الطرق لاختيار رئيس ونائب من 10 = 10 × 9 = 90، لأن الترتيب مهم.</p>
-<h3>غلطة شائعة</h3>
+<h2>غلطة شائعة</h2>
 <p>الغلطة الأولى استخدام التباديل في مسألة اختيار بدون ترتيب، فتطلع الإجابة مضروبة في مضروب عدد العناصر المختارة. الغلطة التانية في التفريق بين "أو" و"و" في مبدأ العد، فالأولى بتجمع والثانية بتضرب. والغلطة التالتة نسيان إن مضروب الصفر يساوي واحد، فيتوقف الحل عند قسمة على صفر.</p>
-<h3>أسئلة متكررة في الامتحان</h3>
-<p>سؤال شائع: «أوجد الحد العام أو الحد المطلوب». اكتب القانون أولًا وعوّض بالأرقام، وتأكد من ترتيب الحد لأن الحد الأول عنده n = 1. وسؤال تاني: «احسب المجموع». حدد إذا كانت المتتابعة حسابية ولا هندسية من الفرق أو النسبة، وبعدها اختر القانون المناسب. وسؤال تالت: «هل المتتابعة حسابية أم هندسية؟» اطرح الحدود المتتالية وجرّب، ولو الفرق ثابت فهي حسابية، ولو النسبة ثابتة فهي هندسية.</p><h3>تدريبات</h3><div class="box">تدريب ٣: احسب 6C2. الحل: 6! ÷ (2! × 4!) = 15.</div><div class="box">تدريب ٤: بكم طريقة يمكن ترتيب 5 أشخاص في صف؟ الحل: 5! = 120.</div>
+<h2>أسئلة متكررة في الامتحان</h2>
+<p>سؤال شائع: «أوجد الحد العام أو الحد المطلوب». اكتب القانون أولًا وعوّض بالأرقام، وتأكد من ترتيب الحد لأن الحد الأول عنده n = 1. وسؤال تاني: «احسب المجموع». حدد إذا كانت المتتابعة حسابية ولا هندسية من الفرق أو النسبة، وبعدها اختر القانون المناسب. وسؤال تالت: «هل المتتابعة حسابية أم هندسية؟» اطرح الحدود المتتالية وجرّب، ولو الفرق ثابت فهي حسابية، ولو النسبة ثابتة فهي هندسية.</p><h2>تدريبات</h2><div class="box">تدريب ٣: احسب 6C2. الحل: 6! ÷ (2! × 4!) = 15.</div><div class="box">تدريب ٤: بكم طريقة يمكن ترتيب 5 أشخاص في صف؟ الحل: 5! = 120.</div>
 <div class="box">تدريب 1: بكم طريقة يمكن ترتيب 4 كتب في رف؟ الحل: 4! = 24.</div>
-<div class="box">تدريب 2: أوجد ق(6، 2). الحل: 6! ÷ (2! × 4!) = 15.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="1" data-e="التبديل يهتم بالترتيب."><b>1) التبيديل يختلف عن التوفيق في أن</b><label><input type="radio" name="q0" value="1"> الترتيب مهم</label><label><input type="radio" name="q0" value="2"> الترتيب غير مهم</label><label><input type="radio" name="q0" value="3"> العدد أكبر دائمًا</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="(5 × 4) ÷ 2 = 10."><b>2) ق(5، 2) يساوي</b><label><input type="radio" name="q1" value="1"> 20</label><label><input type="radio" name="q1" value="2"> 10</label><label><input type="radio" name="q1" value="3"> 5</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="بالتعريف مضروب الصفر واحد."><b>3) مضروب الصفر يساوي</b><label><input type="radio" name="q2" value="1"> صفر</label><label><input type="radio" name="q2" value="2"> 1</label><label><input type="radio" name="q2" value="3"> غير معرف</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-24-solid-geometry.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-26-binomial.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer><p style="margin:0 0 8px"><a href="rahhal/">رحّال: رحلات وفنادق</a> · <a href="10th-pharmacies/">دليل صيدليات العاشر من رمضان</a></p>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+<div class="box">تدريب 2: أوجد ق(6، 2). الحل: 6! ÷ (2! × 4!) = 15.</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="1" data-e="التبديل يهتم بالترتيب."><b>1) التبيديل يختلف عن التوفيق في أن</b><label><input type="radio" name="q0" value="1"> الترتيب مهم</label><label><input type="radio" name="q0" value="2"> الترتيب غير مهم</label><label><input type="radio" name="q0" value="3"> العدد أكبر دائمًا</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="(5 × 4) ÷ 2 = 10."><b>2) ق(5، 2) يساوي</b><label><input type="radio" name="q1" value="1"> 20</label><label><input type="radio" name="q1" value="2"> 10</label><label><input type="radio" name="q1" value="3"> 5</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="بالتعريف مضروب الصفر واحد."><b>3) مضروب الصفر يساوي</b><label><input type="radio" name="q2" value="1"> صفر</label><label><input type="radio" name="q2" value="2"> 1</label><label><input type="radio" name="q2" value="3"> غير معرف</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-24-solid-geometry.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-26-binomial.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer><p style="margin:0 0 8px"><a href="rahhal/">رحّال: رحلات وفنادق</a> · <a href="10th-pharmacies/">دليل صيدليات العاشر من رمضان</a></p>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>

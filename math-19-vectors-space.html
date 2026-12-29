@@ -1,4 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>المتجهات في الفضاء - الرياضيات | شرح ثانوية عامة ببساطة</title><meta name="description" content="المتجهات في الفضاء: إحداثيات المتجه والضرب القياسي والضرب الاتجاهي. المتجه في الفضاء يكتب (x ، y ، z) ومقياسه. أمثلة محلولة وأسئلة للتدريب. مجاني وبدون حساب."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-19-vectors-space.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>المتجهات في الفضاء: الضرب القياسي والاتجاهي والزاوية | مسائل محلولة</title><meta name="description" content="المتجهات في الفضاء: إحداثيات المتجه والضرب القياسي والضرب الاتجاهي. المتجه في الفضاء يكتب (x ، y ، z) ومقياسه. أمثلة محلولة وأسئلة للتدريب. مجاني وبدون حساب."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-19-vectors-space.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
 :root{--c:#4f46e5;--c2:#0891b2;--a:#f59e0b;--bg:#f6f9ff;--ink:#22304a;--mut:#5b6b84}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -17,6 +17,9 @@ header a:hover{background:#eef2ff}
 #res a:hover{background:#f2f6ff}
 main{max-width:1000px;margin:0 auto;padding:24px 18px 40px}
 h1{font-size:36px;font-weight:800;color:#1d2b52;line-height:1.5;margin:.3em 0}
+h2{background:none;color:#1d2b52;padding:0;font-size:25px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.6em;scroll-margin-top:90px}
+ul,ol{padding-inline-start:26px;margin:10px 0}li{margin:6px 0}
+
 h3{background:none;color:#1d2b52;padding:0;font-size:23px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.4em}
 .hero{position:relative;overflow:hidden;border-radius:22px;padding:80px 24px;box-shadow:0 10px 30px #4f46e51c;background:linear-gradient(135deg,#eef2ff,#e0f7fa 55%,#fef9c3);text-align:center}
 .hero h1{font-size:44px;margin:0;color:#1d2b52}
@@ -69,44 +72,49 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script><link rel="stylesheet" href="theme.css"></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><video controls preload="none" poster="thumb_vectors_space.jpg" src="vids/vectors-space.mp4" style="width:100%;max-width:100%;border-radius:16px;background:#0f172a"></video><div class="lm">الرياضيات - الدرس 19</div><h1>المتجهات في الفضاء</h1><div class="note">الدرس التاسع عشر من دروس الرياضيات. المتجهات في الفضاء: المكونات والمقياس والضرب القياسي والاتجاهي. المدة ثلاث دقائق ونصف تقريبًا.</div><h3>الشرح</h3>
+</script><link rel="stylesheet" href="theme.css"></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><video controls preload="none" poster="thumb_vectors_space.jpg" src="vids/vectors-space.mp4" style="width:100%;max-width:100%;border-radius:16px;background:#0f172a"></video><div class="lm">الرياضيات - الدرس 19</div><h1>المتجهات في الفضاء</h1><div class="note">الدرس التاسع عشر من دروس الرياضيات. المتجهات في الفضاء: المكونات والمقياس والضرب القياسي والاتجاهي. المدة ثلاث دقائق ونصف تقريبًا.</div><h2>الشرح</h2>
 <p>المتجه في الفضاء بيتكتب بثلاث مكونات على صورة أ i + ب ي + ج ك، أو على صورة (أ، ب، ج)، والمكونات دي بتعبر عن الإزاحة في كل اتجاه من الاتجاهات الثلاثة المتعامدة. المتجه بيعبر عن كمية ليها مقدار واتجاه، زي القوة والسرعة والإزاحة.</p>
 <p>مقياس المتجه أو طوله بيتحسب بقانون فيثاغورس الممتد: الجذر التربيعي لمجموع مربعات المكونات الثلاثة. والمتجه الوحدة هو متجه طوله واحد وفي نفس اتجاه المتجه الأصلي، وبنحصل عليه بقسمة المتجه على مقياسه.</p>
 <p>جمع وطرح المتجهات بيتم على المكونات. وضرب المتجه في عدد ثابت بيغير طوله بدون ما يغير اتجاهه لو العدد موجب، وبيرجع اتجاهه لو العدد سالب.</p>
 <p>الضرب القياسي بين متجهين ناتجه عدد (قياسي) وبيتحسب بجمع حواصل ضرب المكونات المتناظرة. وله استخدامان مهمان: الأول إيجاد الزاوية بين متجهين، والتاني اختبار التعامد، لأن الضرب القياسي بيساوي صفرًا لو المتجهين متعامدان.</p>
 <p>الضرب الاتجاهي بين متجهين ناتجه متجه تالت عمودي على الاتنين، ومقياسه بيساوي حاصل ضرب المقياسين في جيب الزاوية بينهما، واتجاهه بيتحدد بقاعدة اليد اليمنى. وبيستخدم في إيجاد مساحة متوازي الأضلاع وفي إيجاد متجه عمودي على مستويين.</p>
 <p>المتجهان متوازيان لو كان واحد منهم مضاعف للآخر، وده بيتحقق لو كانت نسب المكونات متساوية، أو لو الضرب الاتجاهي بينهما صفر.</p>
-<h3>القوانين</h3>
-<div class="eq">مقياس المتجه = جذر(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup>)</div>
-<div class="eq">الضرب القياسي = a₁a₂ + b₁b₂ + c₁c₂ = |أ| |ب| جتا θ</div>
-<div class="eq">شرط التعامد: الضرب القياسي = صفر</div>
-<div class="eq">الضرب الاتجاهي = (b₁c₂ − c₁b₂) i − (a₁c₂ − c₁a₂) ي + (a₁b₂ − b₁a₂) ك</div>
-<h3>مثال محلول خطوة بخطوة</h3>
+<h2>القوانين</h2>
+<div style="overflow-x:auto;margin:14px 0">
+<table style="width:100%;border-collapse:collapse;font-size:16px;background:#fff">
+<thead><tr><th style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right;background:#eef2ff;font-weight:700">القانون أو الحالة</th><th style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right;background:#eef2ff;font-weight:700">الصيغة أو القاعدة</th></tr></thead>
+<tbody>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">مقياس المتجه</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">جذر(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup>)</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">الضرب القياسي</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">a₁a₂ + b₁b₂ + c₁c₂ = |أ| |ب| جتا θ</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">شرط التعامد</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">الضرب القياسي = صفر</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">الضرب الاتجاهي</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">(b₁c₂ − c₁b₂) i − (a₁c₂ − c₁a₂) ي + (a₁b₂ − b₁a₂) ك</td></tr>
+</tbody></table></div>
+<h2>مثال محلول خطوة بخطوة</h2>
 <p>أوجد الزاوية بين المتجهين أ = (1، 2، 2) و ب = (2، 1، 0).</p>
 <p>الخطوة الأولى: نحسب الضرب القياسي = 1×2 + 2×1 + 2×0 = 4.</p>
 <p>الخطوة الثانية: مقياس أ = جذر(1 + 4 + 4) = 3، ومقياس ب = جذر(4 + 1 + 0) = جذر 5 ≈ 2.24.</p>
 <p>الخطوة الثالثة: جتا θ = 4 ÷ (3 × 2.24) = 4 ÷ 6.71 ≈ 0.596.</p>
 <p>الخطوة الرابعة: θ = جتا^(−1)(0.596) ≈ 53.4 درجة.</p>
 <p>الزاوية حادة لأن جيب التمام موجب، وده متوقع لأن الضرب القياسي موجب.</p>
-<h3>سؤال على نمط الامتحان</h3>
+<h2>سؤال على نمط الامتحان</h2>
 <p>السؤال: أوجد متجه وحدة في اتجاه المتجه أ = (3، −4، 12)، ثم أوجد مساحة متوازي الأضلاع المكون من أ والمتجه ب = (1، 0، 0).</p>
 <p>الحل: مقياس أ = جذر(9 + 16 + 144) = جذر 169 = 13، إذن متجه الوحدة = (3 ÷ 13، −4 ÷ 13، 12 ÷ 13).</p>
 <p>للضرب الاتجاهي: أ × ب = ((−4)(0) − (12)(0)، (12)(1) − (3)(0)، (3)(0) − (−4)(1)) = (0، 12، 4).</p>
 <p>مقياس الضرب الاتجاهي = جذر(0 + 144 + 16) = جذر 160 ≈ 12.65، وهي مساحة متوازي الأضلاع.</p>
-<h3>المتجهات في الفضاء</h3>
+<h2>المتجهات في الفضاء</h2>
 <p>المتجه في الفضاء بيتكتب بثلاث مركبات (a, b, c)، أو بدلالة متجهات الوحدة i وj وk. والعمليات الأساسية: الجمع والطرح عنصرًا بعنصر، والضرب في عدد ثابت، والضرب القياسي والضرب الاتجاهي.</p>
 <p>الضرب القياسي بين متجهين = مجموع حاصل ضرب المركبات المتناظرة، وناتجه عدد قياسي. ولو الضرب القياسي = صفر فالمتجهان متعامدان. وطوله |A| = جذر(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup>). والزاوية بين متجهين من العلاقة: جتا θ = (A·B) ÷ (|A||B|).</p>
-<h3>الضرب الاتجاهي وتطبيقاته</h3>
+<h2>الضرب الاتجاهي وتطبيقاته</h2>
 <p>الضرب الاتجاهي بين متجهين بيدي متجهًا تالتًا عموديًا على الاتنين، وطوله = |A||B| جا θ. وبيتحسب بمحدد 3×3 صفه الأول i j k والصف التاني مركبات A والتالت مركبات B.</p>
 <p>وتطبيقاته: إيجاد مساحة متوازي الأضلاع = طول الضرب الاتجاهي، ومساحة المثلث = نصف طوله، وإيجاد متجه عمودي على مستوى معين.</p>
 <p>مثال: A = (1, 2, 3) وB = (4, 5, 6). الضرب القياسي = 4 + 10 + 18 = 32. والضرب الاتجاهي = (2×6 − 3×5، 3×4 − 1×6، 1×5 − 2×4) = (−3, 6, −3).</p>
-<h3>معادلة المستوى والخط في الفضاء</h3>
+<h2>معادلة المستوى والخط في الفضاء</h2>
 <p>معادلة المستوى اللي بيمر بنقطة (x₀, y₀, z₀) ومتجه عمودي عليه (a, b, c) هي a(x − x₀) + b(y − y₀) + c(z − z₀) = 0. والمتجه العمودي بيتحصل عليه بالضرب الاتجاهي لمتجهين في المستوى.</p>
 <p>والخط المستقيم في الفضاء بيتوصف بنقطة ومتجه اتجاه، وصورته البارامترية: x = x₀ + at، y = y₀ + bt، z = z₀ + ct.</p>
-<h3>غلطة شائعة</h3>
+<h2>غلطة شائعة</h2>
 <p>الغلطة الأولى نسيان تربيع المكونات في حساب المقياس، فيجمع المكونات مباشرة. الغلطة التانية في الضرب القياسي إن الطالب يطلع الناتج متجهًا، والصحيح إنه عدد قياسي. والغلطة التالتة في إشارات الضرب الاتجاهي، خصوصًا الحد الأوسط اللي بياخد إشارة سالب قبل القوس.</p>
-<h3>أسئلة متكررة في الامتحان</h3>
+<h2>أسئلة متكررة في الامتحان</h2>
 <p>سؤال شائع: «أوجد الضرب القياسي والزاوية بين المتجهين». احسب الضرب القياسي والأطوال، وبعدها استخدم قانون جتا. وسؤال تاني: «أوجد مساحة المثلث». احسب الضرب الاتجاهي لمتجهين من رأس واحد وخد نصف طوله. وسؤال تالت: «أوجد متجهًا عموديًا على متجهين». ده الضرب الاتجاهي نفسه، وناتجه عمودي على الاتنين.</p>
-<h3>تدريبات</h3><div class="box">تدريب ٣: احسب الضرب القياسي لـ(2, −1, 3) و(1, 4, 2). الحل: 2 − 4 + 6 = 4.</div><div class="box">تدريب ٤: أوجد طول المتجه (3, 4, 12). الحل: جذر(9 + 16 + 144) = 13.</div><div class="box">تدريب ٥: هل المتجهان (1, 2, −1) و(2, −1, 0) متعامدان؟ الحل: الضرب القياسي = 2 − 2 + 0 = 0، فنعم متعامدان.</div>
+<h2>تدريبات</h2><div class="box">تدريب ٣: احسب الضرب القياسي لـ(2, −1, 3) و(1, 4, 2). الحل: 2 − 4 + 6 = 4.</div><div class="box">تدريب ٤: أوجد طول المتجه (3, 4, 12). الحل: جذر(9 + 16 + 144) = 13.</div><div class="box">تدريب ٥: هل المتجهان (1, 2, −1) و(2, −1, 0) متعامدان؟ الحل: الضرب القياسي = 2 − 2 + 0 = 0، فنعم متعامدان.</div>
 <div class="box">تدريب 1: أوجد مقياس المتجه (2، 3، 6). الحل: جذر(4 + 9 + 36) = جذر 49 = 7.</div>
-<div class="box">تدريب 2: هل المتجهان (1، 2، 3) و (2، −1، 0) متعامدان؟ الحل: الضرب القياسي = 2 − 2 + 0 = 0، إذن متعامدان.</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="التعامد يعطي ضربًا قياسيًا صفريًا."><b>1) الضرب القياسي لمتجهين متعامدين يساوي</b><label><input type="radio" name="q0" value="1"> 1</label><label><input type="radio" name="q0" value="2"> صفر</label><label><input type="radio" name="q0" value="3"> مقياسيهما</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الجذر التربيعي لمجموع المربعات."><b>2) مقياس المتجه (1، 2، 2) يساوي</b><label><input type="radio" name="q1" value="1"> 5</label><label><input type="radio" name="q1" value="2"> 3</label><label><input type="radio" name="q1" value="3"> 9</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الناتج متجه عمودي على المستوى الذي يحتويهما."><b>3) الضرب الاتجاهي لمتجهين ينتج</b><label><input type="radio" name="q2" value="1"> عددًا قياسيًا</label><label><input type="radio" name="q2" value="2"> متجهًا عموديًا على الاثنين</label><label><input type="radio" name="q2" value="3"> مجموع المتجهين</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-18-determinants-cramer.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-20-lines-planes.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer><p style="margin:0 0 8px"><a href="rahhal/">رحّال: رحلات وفنادق</a> · <a href="10th-pharmacies/">دليل صيدليات العاشر من رمضان</a></p>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+<div class="box">تدريب 2: هل المتجهان (1، 2، 3) و (2، −1، 0) متعامدان؟ الحل: الضرب القياسي = 2 − 2 + 0 = 0، إذن متعامدان.</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="2" data-e="التعامد يعطي ضربًا قياسيًا صفريًا."><b>1) الضرب القياسي لمتجهين متعامدين يساوي</b><label><input type="radio" name="q0" value="1"> 1</label><label><input type="radio" name="q0" value="2"> صفر</label><label><input type="radio" name="q0" value="3"> مقياسيهما</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الجذر التربيعي لمجموع المربعات."><b>2) مقياس المتجه (1، 2، 2) يساوي</b><label><input type="radio" name="q1" value="1"> 5</label><label><input type="radio" name="q1" value="2"> 3</label><label><input type="radio" name="q1" value="3"> 9</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الناتج متجه عمودي على المستوى الذي يحتويهما."><b>3) الضرب الاتجاهي لمتجهين ينتج</b><label><input type="radio" name="q2" value="1"> عددًا قياسيًا</label><label><input type="radio" name="q2" value="2"> متجهًا عموديًا على الاثنين</label><label><input type="radio" name="q2" value="3"> مجموع المتجهين</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-18-determinants-cramer.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-20-lines-planes.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer><p style="margin:0 0 8px"><a href="rahhal/">رحّال: رحلات وفنادق</a> · <a href="10th-pharmacies/">دليل صيدليات العاشر من رمضان</a></p>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>

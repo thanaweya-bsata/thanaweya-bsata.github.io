@@ -1,4 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مشتقات الدوال الأسية واللوغاريتمية | الرياضيات ثانوية عامة</title><meta name="description" content="مشتقات الدوال الأسية واللوغاريتمية: اشتقاق e^x و ln x مع قاعدة السلسلة. النمو والتحلل الأسي: الكمية N = N₀ e^(kt). أمثلة محلولة وأسئلة للتدريب."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-12-exp-log-derivatives.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مشتقة e^x وln x وa^x: الاشتقاق الأسية واللوغاريتمي | مسائل محلولة</title><meta name="description" content="مشتقات الدوال الأسية واللوغاريتمية: اشتقاق e^x و ln x مع قاعدة السلسلة. النمو والتحلل الأسي: الكمية N = N₀ e^(kt). أمثلة محلولة وأسئلة للتدريب."><link rel="canonical" href="https://thanaweya-bsata.github.io/math-12-exp-log-derivatives.html"><meta name="theme-color" content="#4f46e5"><link rel="icon" href="logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
 :root{--c:#4f46e5;--c2:#0891b2;--a:#f59e0b;--bg:#f6f9ff;--ink:#22304a;--mut:#5b6b84}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -17,6 +17,9 @@ header a:hover{background:#eef2ff}
 #res a:hover{background:#f2f6ff}
 main{max-width:1000px;margin:0 auto;padding:24px 18px 40px}
 h1{font-size:36px;font-weight:800;color:#1d2b52;line-height:1.5;margin:.3em 0}
+h2{background:none;color:#1d2b52;padding:0;font-size:25px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.6em;scroll-margin-top:90px}
+ul,ol{padding-inline-start:26px;margin:10px 0}li{margin:6px 0}
+
 h3{background:none;color:#1d2b52;padding:0;font-size:23px;font-weight:800;border-inline-start:6px solid var(--a);padding-inline-start:12px;margin-top:1.4em}
 .hero{position:relative;overflow:hidden;border-radius:22px;padding:80px 24px;box-shadow:0 10px 30px #4f46e51c;background:linear-gradient(135deg,#eef2ff,#e0f7fa 55%,#fef9c3);text-align:center}
 .hero h1{font-size:44px;margin:0;color:#1d2b52}
@@ -69,52 +72,57 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-W55D2PLQGK');
-</script><link rel="stylesheet" href="theme.css"></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><video controls preload="none" poster="thumb_exp_log_derivatives.jpg" src="vids/exp-log-derivatives.mp4" style="width:100%;max-width:100%;border-radius:16px;background:#0f172a"></video><div class="lm">الرياضيات - الدرس 12</div><h1>مشتقات الدوال الأسية واللوغاريتمية</h1><div class="note">الدرس الثاني عشر من دروس الرياضيات. مشتقات الدوال الأسية واللوغاريتمية وتطبيق قاعدة السلسلة معها. المدة ثلاث دقائق تقريبًا.</div><h3>الشرح</h3>
+</script><link rel="stylesheet" href="theme.css"></head><body><header><a href="index.html" style="display:flex;align-items:center;gap:10px;padding:0"><img src="logo.png" alt="شعار ثانوية عامة ببساطة" width="256" height="256"><b>ثانوية عامة ببساطة</b></a><nav><a href="physics.html">الفيزياء</a><a href="chemistry.html">الكيمياء</a><a href="math.html">الرياضيات</a><a href="index.html#subjects">كل المواد</a></nav><div class="sbox"><input id="q" type="search" placeholder="ابحث في المواد والدروس..." autocomplete="off"><div id="res"></div></div></header><main><div class="lesson"><video controls preload="none" poster="thumb_exp_log_derivatives.jpg" src="vids/exp-log-derivatives.mp4" style="width:100%;max-width:100%;border-radius:16px;background:#0f172a"></video><div class="lm">الرياضيات - الدرس 12</div><h1>مشتقات الدوال الأسية واللوغاريتمية</h1><div class="note">الدرس الثاني عشر من دروس الرياضيات. مشتقات الدوال الأسية واللوغاريتمية وتطبيق قاعدة السلسلة معها. المدة ثلاث دقائق تقريبًا.</div><h2>الشرح</h2>
 <p>الدالة الأسية الطبيعية e^x هي الدالة الوحيدة اللي مشتقتها تساوي نفسها، وده اللي بيميزها ويخليها أساس للنمو والاضمحلال في الفيزياء والاقتصاد. أي دالة على الصورة e^(u) مشتقتها هي e^(u) مضروبة في مشتقة الأس u، وده تطبيق مباشر لقاعدة السلسلة.</p>
 <p>لو الأساس مش e، زي 2^x أو 5^x، فالمشتقة بتساوي الدالة نفسها مضروبة في لوغاريتم الأساس. يعني مشتقة a^x هي a^x في ln a. لاحظ إن ln a رقم ثابت، فمثلًا مشتقة 2^x هي 2^x في ln 2.</p>
 <p>الدالة اللوغاريتمية الطبيعية ln x مشتقتها 1 ÷ x، ودي حالة خاصة من قاعدة عامة: مشتقة ln u تساوي مشتقة u ÷ u. والقاعدة دي مهمة جدًا في التكامل بالتعويض وفي مسائل النمو.</p>
 <p>لو اللوغاريتم بأساس تاني، زي log_a x، فالمشتقة تساوي 1 ÷ (x ln a). يعني فيه عامل قسمة إضافي على لوغاريتم الأساس.</p>
 <p>فيه تطبيق مهم اسمه الاشتقاق اللوغاريتمي، بنستخدمه لما تكون الدالة مرفوعة لأس متغير، زي x^x. بناخد لوغاريتم الطرفين الأول، فبيتحول الأس لمضروب، وبعدين نشتق ضمنيًا. الطريقة دي بتحول مسائل مستحيلة إلى مسائل بسيطة.</p>
 <p>كمان الدوال الأسية واللوغاريتمية بتربط بينها علاقة عكسية، وكتير من مسائل الامتحان بتعتمد على تبسيط التعبير قبل الاشتقاق باستخدام خصائص اللوغاريتمات.</p>
-<h3>القوانين</h3>
-<div class="eq">مشتقة e^x = e^x، ومشتقة e^(u) = e^(u) × u′</div>
-<div class="eq">مشتقة a^x = a^x × ln a</div>
-<div class="eq">مشتقة ln x = 1 ÷ x، ومشتقة ln u = u′ ÷ u</div>
-<div class="eq">مشتقة log_a x = 1 ÷ (x ln a)</div>
-<h3>مثال محلول خطوة بخطوة</h3>
+<h2>القوانين</h2>
+<div style="overflow-x:auto;margin:14px 0">
+<table style="width:100%;border-collapse:collapse;font-size:16px;background:#fff">
+<thead><tr><th style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right;background:#eef2ff;font-weight:700">القانون أو الحالة</th><th style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right;background:#eef2ff;font-weight:700">الصيغة أو القاعدة</th></tr></thead>
+<tbody>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">مشتقة e^x</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">e^x، ومشتقة e^(u) = e^(u) × u′</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">مشتقة a^x</td><td dir="ltr" style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">a^x × ln a</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">مشتقة ln x</td><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">1 ÷ x، ومشتقة ln u = u′ ÷ u</td></tr>
+<tr><td style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">مشتقة log_a x</td><td dir="ltr" style="border:1px solid #dbe3f4;padding:10px 12px;text-align:right">1 ÷ (x ln a)</td></tr>
+</tbody></table></div>
+<h2>مثال محلول خطوة بخطوة</h2>
 <p>أوجد المشتقة الأولى للدالة y = e^(3x<sup>2</sup> + 1).</p>
 <p>الخطوة الأولى: نحدد الأس u = 3x<sup>2</sup> + 1.</p>
 <p>الخطوة الثانية: نشتق الأس: u′ = 6x.</p>
 <p>الخطوة الثالثة: نطبق القاعدة: y′ = e^(3x<sup>2</sup> + 1) × 6x.</p>
 <p>الخطوة الرابعة: نرتب الناتج: y′ = 6x e^(3x<sup>2</sup> + 1).</p>
 <p>للتحقق: عند x = 0 تكون المشتقة صفرًا، وده منطقي لأن الدالة عند الصفر في أقل قيمة لها، فالمماس أفقي.</p>
-<h3>سؤال على نمط الامتحان</h3>
+<h2>سؤال على نمط الامتحان</h2>
 <p>السؤال: أوجد المشتقة الأولى للدالة y = ln(2x<sup>2</sup> + 5)، ثم أوجد قيمة المشتقة عند x = 1.</p>
 <p>الحل: نطبق القاعدة: y′ = (مشتقة الداخل) ÷ الداخل = 4x ÷ (2x<sup>2</sup> + 5).</p>
 <p>عند x = 1: y′ = 4 ÷ (2 + 5) = 4 ÷ 7 ≈ 0.571.</p>
 <p>لاحظ إن الإشارة موجبة لأن الداخل موجب دائمًا، والدالة متزايدة عند النقطة دي.</p>
-<h3>قواعد الاشتقاق للدوال الأسية واللوغاريتمية</h3>
+<h2>قواعد الاشتقاق للدوال الأسية واللوغاريتمية</h2>
 <p>مشتقة e^x هي e^x نفسها، وده اللي بيميز الدالة الأسية الطبيعية، لأن معدل تغيرها بيساوي قيمتها. ولو كان الأس دالة في x، زي e^(3x)، بنستخدم قاعدة السلسلة: المشتقة = 3 e^(3x). والقاعدة العامة إن مشتقة e^u = u′ × e^u.</p>
 <p>ولو الأساس مش e، زي 2^x، فالمشتقة = 2^x × ln 2. والقاعدة العامة إن مشتقة a^x = a^x × ln a. والسبب إن a = e^(ln a)، فالاشتقاق بيرجع للحالة الطبيعية.</p>
 <p>ومشتقة ln x هي 1 ÷ x، ودي صحيحة لما x أكبر من صفر. ولو كان داخل اللوغاريتم دالة، زي ln(x<sup>2</sup> + 1)، فالمشتقة = 2x ÷ (x<sup>2</sup> + 1) بقاعدة السلسلة. والقاعدة العامة إن مشتقة ln u = u′ ÷ u.</p>
 <p>ولو كان اللوغاريتم بأساس تاني، زي log₂ x، فالمشتقة = 1 ÷ (x ln 2). والقاعدة إن مشتقة log_a x = 1 ÷ (x ln a).</p>
-<h3>أمثلة متدرجة</h3>
+<h2>أمثلة متدرجة</h2>
 <p>مثال أول: y = e^(5x). المشتقة = 5 e^(5x). مثال تاني: y = e^(x<sup>2</sup>). المشتقة = 2x e^(x<sup>2</sup>).</p>
 <p>مثال تالت: y = ln(3x + 2). المشتقة = 3 ÷ (3x + 2). مثال رابع: y = x ln x. دي حاصل ضرب، فالمشتقة بقاعدة الضرب = ln x + x × (1 ÷ x) = ln x + 1.</p>
 <p>مثال خامس: y = e^x ÷ x. دي قسمة، فالمشتقة = (e^x × x − e^x × 1) ÷ x<sup>2</sup> = e^x (x − 1) ÷ x<sup>2</sup>.</p>
 <p>مثال سادس: y = جا(e^x). الداخل e^x ومشتقتها e^x، فالمشتقة = e^x جتا(e^x).</p>
-<h3>تطبيقات في الامتحان</h3>
+<h2>تطبيقات في الامتحان</h2>
 <p>بيطلبوا كتير إيجاد معادلة المماس لمنحنى أسّي عند نقطة. الطريقة: اشتق الدالة، عوّض بإحداثي x للنقطة عشان تجيب الميل، وبعدها استخدم صيغة معادلة الخط المستقيم بمعلومية نقطة وميل.</p>
 <p>وبيطلبوا كذلك إيجاد النهايات اللي فيها e وln، وده بيعتمد على إن e^0 = 1 وln 1 = 0. ولو النهاية شكلها غير معرّف، بنستخدم قاعدة لوبيتال بمشتقة البسط والمقام.</p>
-<h3>غلطة شائعة</h3>
+<h2>غلطة شائعة</h2>
 <p>الغلطة الأولى إن الطالب يشتق ln u ويكتب 1 ÷ u وينسى مشتقة الداخل، ودي بتضيع درجات كتير. الغلطة التانية الخلط بين مشتقة a^x ومشتقة x^a، فالأولى أسية والثانية قوة، وكل واحدة ليها قانون مختلف تمامًا. والغلطة التالتة نسيان ln a في مشتقة الأساس غير الطبيعي، فيكتب مشتقة 3^x كأنها 3^x بس.</p>
-<h3>الفرق بين الحالة الطبيعية وغيرها</h3>
+<h2>الفرق بين الحالة الطبيعية وغيرها</h2>
 <p>الدالة e^x هي الحالة اللي مشتقتها نفسها، وده اللي بيخليها أساس النمو والاضمحلال في التطبيقات. ولو الأساس مش e، زي 5^x، فمشتقتها 5^x × ln 5، والفرق إن فيه معامل ثابت هو لوغاريتم الأساس. وكل ما الأساس يكبر، المعامل يكبر، فالنمو بيبقى أسرع.</p>
 <p>وفي اللوغاريتمات، ln x أساسه e، ومشتقتها أبسط صورة: 1 ÷ x. ولو الأساس 10، زي log x، فالمشتقة = 1 ÷ (x ln 10)، لأن ln 10 عدد ثابت. وكتير من الطلبة بينسى المعامل ده في المسائل.</p>
 <p>وتطبيق مهم: لو y = e^(−x)، فالمشتقة = سالب e^(−x)، والسالب هنا معناه إن الدالة بتقل، وده نموذج الاضمحلال الإشعاعي والتبريد. ولو y = e^(kx)، فالمشتقة = k e^(kx)، وإشارة k هي اللي بتحدد نمو ولا اضمحلال.</p>
-<h3>أسئلة متكررة في الامتحان</h3>
+<h2>أسئلة متكررة في الامتحان</h2>
 <p>سؤال شائع: «أوجد المشتقة الأولى». لازم تحدد إذا كانت الدالة بسيطة ولا مركبة ولا حاصل ضرب، وتختار القاعدة المناسبة. وسؤال تاني: «أوجد قيمة المشتقة عند نقطة». بتشتق الأول وبعدها تعوّض، وده الفرق عن قيمة الدالة نفسها.</p>
 <p>وسؤال تالت: «أوجد معادلة المماس». بعد الميل، بتستخدم y − y₁ = m(x − x₁)، وبتحسب y₁ من الدالة الأصلية مش من المشتقة.</p>
-<h3>تدريبات</h3><div class="box">تدريب ٣: أوجد مشتقة y = e^(2x + 1). الحل: 2e^(2x + 1).</div><div class="box">تدريب ٤: أوجد مشتقة y = ln(x<sup>2</sup> − 1). الحل: 2x ÷ (x<sup>2</sup> − 1).</div><div class="box">تدريب ٥: أوجد مشتقة y = 3^x. الحل: 3^x × ln 3.</div>
+<h2>تدريبات</h2><div class="box">تدريب ٣: أوجد مشتقة y = e^(2x + 1). الحل: 2e^(2x + 1).</div><div class="box">تدريب ٤: أوجد مشتقة y = ln(x<sup>2</sup> − 1). الحل: 2x ÷ (x<sup>2</sup> − 1).</div><div class="box">تدريب ٥: أوجد مشتقة y = 3^x. الحل: 3^x × ln 3.</div>
 <div class="box">تدريب 1: أوجد مشتقة y = e^(5x). الحل: y′ = 5 e^(5x).</div>
-<div class="box">تدريب 2: أوجد مشتقة y = ln(3x + 1). الحل: y′ = 3 ÷ (3x + 1).</div><h3>اختبر نفسك</h3><div class="quiz"><div class="qq" data-a="2" data-e="الدالة الأسية الطبيعية مشتقتها نفسها."><b>1) مشتقة e^x تساوي</b><label><input type="radio" name="q0" value="1"> x e^(x−1)</label><label><input type="radio" name="q0" value="2"> e^x</label><label><input type="radio" name="q0" value="3"> e^x ÷ x</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="بقاعدة السلسلة نحصل على 5 ÷ 5x وهو 1 ÷ x."><b>2) مشتقة ln(5x) تساوي</b><label><input type="radio" name="q1" value="1"> 5 ÷ x</label><label><input type="radio" name="q1" value="2"> 1 ÷ x</label><label><input type="radio" name="q1" value="3"> 5x</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الأساس غير الطبيعي يضاف له لوغاريتم الأساس."><b>3) مشتقة 2^x تساوي</b><label><input type="radio" name="q2" value="1"> 2^x</label><label><input type="radio" name="q2" value="2"> 2^x ln 2</label><label><input type="radio" name="q2" value="3"> x 2^(x−1)</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-11-curve-sketching.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-13-trig-limits-derivatives.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer><p style="margin:0 0 8px"><a href="rahhal/">رحّال: رحلات وفنادق</a> · <a href="10th-pharmacies/">دليل صيدليات العاشر من رمضان</a></p>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
+<div class="box">تدريب 2: أوجد مشتقة y = ln(3x + 1). الحل: y′ = 3 ÷ (3x + 1).</div><h2>اختبر نفسك</h2><div class="quiz"><div class="qq" data-a="2" data-e="الدالة الأسية الطبيعية مشتقتها نفسها."><b>1) مشتقة e^x تساوي</b><label><input type="radio" name="q0" value="1"> x e^(x−1)</label><label><input type="radio" name="q0" value="2"> e^x</label><label><input type="radio" name="q0" value="3"> e^x ÷ x</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="بقاعدة السلسلة نحصل على 5 ÷ 5x وهو 1 ÷ x."><b>2) مشتقة ln(5x) تساوي</b><label><input type="radio" name="q1" value="1"> 5 ÷ x</label><label><input type="radio" name="q1" value="2"> 1 ÷ x</label><label><input type="radio" name="q1" value="3"> 5x</label><div class="fb"></div></div><div class="qq" data-a="2" data-e="الأساس غير الطبيعي يضاف له لوغاريتم الأساس."><b>3) مشتقة 2^x تساوي</b><label><input type="radio" name="q2" value="1"> 2^x</label><label><input type="radio" name="q2" value="2"> 2^x ln 2</label><label><input type="radio" name="q2" value="3"> x 2^(x−1)</label><div class="fb"></div></div><button class="qbtn" onclick="chk()">تصحيح الإجابات</button> <b id="score"></b></div><div class="lnav"><a href="math-11-curve-sketching.html">الدرس السابق</a><a href="math.html#lessons">كل دروس الرياضيات</a><a href="math-13-trig-limits-derivatives.html">الدرس التالي</a></div></div></main><script>function chk(){var t=0,n=0;document.querySelectorAll(".qq").forEach(function(q){n++;var a=q.getAttribute("data-a"),s=q.querySelector("input:checked"),f=q.querySelector(".fb");if(!s){f.className="fb no";f.textContent="اختر إجابة أولًا.";return}if(s.value===a){t++;f.className="fb ok";f.textContent="إجابة صحيحة. "+q.getAttribute("data-e")}else{f.className="fb no";f.textContent="إجابة غير صحيحة. "+q.getAttribute("data-e")}});document.getElementById("score").textContent="نتيجتك: "+t+" من "+n}</script><footer><p style="margin:0 0 8px"><a href="rahhal/">رحّال: رحلات وفنادق</a> · <a href="10th-pharmacies/">دليل صيدليات العاشر من رمضان</a></p>دروس أصلية من إعدادنا لمنهج الصف الثالث الثانوي. راجع الشرح دائمًا مع كتاب الوزارة ومعلمك.</footer><script src="search.js"></script></body></html>
