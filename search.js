@@ -34,3 +34,47 @@ const I=[{"u": "arabic.html", "t": "اللغة العربية", "s": ""}, {"u": 
     document.head.appendChild(g);
   }catch(e){}
 })();
+
+/* ===== مذكرة الكيمياء الكاملة: بلوك شراء على صفحات الكيمياء ===== */
+(function(){
+ try{
+  var p = location.pathname || "";
+  var isLesson = /^\/chem-\d/.test(p);
+  var isIndex  = /\/chemistry\.html$/.test(p);
+  if(!isLesson && !isIndex) return;
+  if(document.getElementById("memo-buy")) return;
+  var WA = "https://wa.me/201112632894?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D8%B0%D9%83%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9%20-%2050%20%D8%AC%D9%86%D9%8A%D9%87.%20%D9%87%D8%A8%D8%B9%D8%AA%20%D8%B3%D9%83%D8%B1%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D8%B9%D9%84%D9%89%20%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8.";
+  var css = "#memo-buy{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:linear-gradient(135deg,#ecfdf5,#f0fdfa);border:1px solid #a7f3d0;border-inline-start:5px solid #059669;border-radius:14px;padding:12px 16px;margin:16px 0;font-family:'Cairo',Tahoma,sans-serif;box-shadow:0 2px 10px #05966914}"
+   + "#memo-buy .mb-t{flex:1;min-width:200px;line-height:1.6}"
+   + "#memo-buy .mb-t b{display:block;font-size:17px;color:#065f46}"
+   + "#memo-buy .mb-t span{font-size:14.5px;color:#3f5b52}"
+   + "#memo-buy .mb-btn{background:#059669;color:#fff;text-decoration:none;font-weight:700;font-size:15.5px;padding:9px 18px;border-radius:10px;white-space:nowrap}"
+   + "#memo-buy .mb-btn:hover{background:#047857}"
+   + "#memo-buy .mb-more{color:#047857;font-weight:700;font-size:14.5px;text-decoration:underline;white-space:nowrap}"
+   + "@media(max-width:600px){#memo-buy .mb-btn,#memo-buy .mb-more{flex:1;text-align:center}}";
+  var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+  var d = document.createElement("div");
+  d.id = "memo-buy";
+  d.innerHTML = '<div class="mb-t"><b>المذكرة كاملة في ملف PDF واحد</b>'
+    + '<span>٥٤ درس + ٩٠ مثال محلول + ١٦٢ سؤال على نمط الامتحان بإجاباتهم — ٥٠ جنيه.</span></div>'
+    + '<a class="mb-btn" href="' + WA + '" target="_blank" rel="noopener">اطلب على واتساب</a>'
+    + '<a class="mb-more" href="/store/chemistry-memo.html">التفاصيل</a>';
+  if(isLesson){
+    var les = document.querySelector(".lesson");
+    if(!les) return;
+    var note = les.querySelector(".note");
+    var h1 = les.querySelector("h1");
+    if(note) les.insertBefore(d, note.nextSibling);
+    else if(h1) les.insertBefore(d, h1.nextSibling);
+    else les.insertBefore(d, les.firstChild);
+  } else {
+    var hero = document.querySelector(".subjhero");
+    if(hero && hero.parentNode) hero.parentNode.insertBefore(d, hero.nextSibling);
+  }
+  d.addEventListener("click", function(e){
+    var a = e.target.closest ? e.target.closest("a.mb-btn") : null;
+    if(!a) return;
+    try{ fetch("https://abacus.jasoncameron.dev/hit/mofed-store/chem-memo-block",{mode:"cors",keepalive:true}).catch(function(){}); }catch(x){}
+  }, true);
+ }catch(e){}
+})();
