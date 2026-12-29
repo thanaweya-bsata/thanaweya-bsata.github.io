@@ -74,7 +74,7 @@ const I=[{"u": "arabic.html", "t": "اللغة العربية", "s": ""}, {"u": 
   d.addEventListener("click", function(e){
     var a = e.target.closest ? e.target.closest("a.mb-btn") : null;
     if(!a) return;
-    try{ fetch("https://abacus.jasoncameron.dev/hit/mofed-store/chem-memo-block",{mode:"cors",keepalive:true}).catch(function(){}); }catch(x){}
+    try{ fetch("https://abacus.jasoncameron.dev/hit/mofed-store/chem-memo-buy",{mode:"cors",keepalive:true}).catch(function(){}); }catch(x){}
   }, true);
  }catch(e){}
 })();
